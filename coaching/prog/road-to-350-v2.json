@@ -182,13 +182,23 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Muscle-up lesté",
      "sets": 6,
      "reps": 1,
      "kg": 1.25,
      "rpe": 7,
      "rest": 150,
-     "cue": "Échauffement 10-15 min + montée progressive. Singles propres et explosifs, transition rapide. Charge = lest ajouté. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge."
+     "cue": "Montée progressive. Singles propres et explosifs, transition rapide. Charge = lest ajouté. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge."
     },
     {
      "name": "Tractions lestées",
@@ -225,6 +235,25 @@
      "rpe": 8,
      "rest": 75,
      "cue": "Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge. 10 → 12."
+    },
+    {
+     "name": "Face pull",
+     "sets": 3,
+     "reps": 15,
+     "kg": 0,
+     "rpe": 7,
+     "rest": 60,
+     "cue": "Santé des épaules et position scapulaire en traction. Charge à compléter."
+    },
+    {
+     "name": "Front lever isométrique",
+     "sets": 4,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Force de dépression des omoplates et gainage, utile en traction et au muscle-up. Position la plus dure que tu tiens proprement (tuck, advanced tuck…).",
+     "unit": "sec"
     }
    ]
   },
@@ -234,13 +263,23 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Dips lestés",
      "sets": 5,
      "reps": 5,
      "kg": 23.75,
      "rpe": 7,
      "rest": 210,
-     "cue": "Échauffement 10-15 min + montée progressive. Charge = lest ajouté. Épaules sous les coudes en bas. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge."
+     "cue": "Montée progressive. Charge = lest ajouté. Épaules sous les coudes en bas. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge."
     },
     {
      "name": "Squat",
@@ -250,6 +289,51 @@
      "rpe": 6.5,
      "rest": 150,
      "cue": "Volume, vitesse constante à la remontée. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge."
+    },
+    {
+     "name": "Développé couché haltères",
+     "sets": 3,
+     "reps": 8,
+     "kg": 22,
+     "rpe": 8,
+     "rest": 120,
+     "cue": "Pecs, muscles moteurs des dips. 8 → 10 reps, omoplates serrées. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Extension triceps barre au front",
+     "sets": 3,
+     "reps": 10,
+     "kg": 20,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Triceps (longue portion) : la fin de poussée des dips. 10 → 12 reps, coudes fixes. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Presse à cuisses",
+     "sets": 3,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 120,
+     "cue": "Volume quadriceps en complément du squat, sans charger le dos. 10 → 12 reps. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Leg extension",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 75,
+     "cue": "Quadriceps : force de remontée au squat. 12 → 15 reps, 1 s en haut. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Crunch à la poulie",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Abdos. 12 → 15 reps, enroule le buste, bassin fixe. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -258,6 +342,16 @@
    "name": "S2 · Accumulation — Hypertrophie haut du corps",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Développé incliné haltères",
      "sets": 3,
@@ -320,6 +414,24 @@
      "rpe": 8,
      "rest": 60,
      "cue": "Triceps. 12 → 15 reps, coudes fixes. Corde ou barre. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Développé militaire haltères",
+     "sets": 3,
+     "reps": 10,
+     "kg": 14,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Épaules (faisceau antérieur). 10 → 12 reps, assis, dos calé. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Pull-over poulie haute",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 75,
+     "cue": "Grand dorsal (largeur). 12 → 15 reps. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -329,13 +441,23 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Squat",
      "sets": 5,
      "reps": 5,
      "kg": 62.5,
      "rpe": 7,
      "rest": 180,
-     "cue": "Échauffement 10-15 min + montée progressive. Profondeur compétition. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge."
+     "cue": "Montée progressive. Profondeur compétition. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge."
     },
     {
      "name": "Soulevé de terre roumain",
@@ -365,14 +487,31 @@
      "cue": "Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge. Charge à compléter."
     },
     {
-     "name": "Gainage abdominal",
+     "name": "Crunch à la poulie",
      "sets": 3,
-     "reps": 45,
+     "reps": 12,
      "kg": 0,
-     "rpe": 7,
+     "rpe": 8,
      "rest": 60,
-     "cue": "Ajoute 5 s par semaine.",
-     "unit": "sec"
+     "cue": "Abdos. 12 → 15 reps, enroule le buste, bassin fixe. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Leg extension",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 75,
+     "cue": "Quadriceps : force de remontée au squat. 12 → 15 reps. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Extensions lombaires",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 7.5,
+     "rest": 75,
+     "cue": "Gainage du dos pour tenir le buste droit au squat lourd. 12 → 15 reps, lest contre la poitrine si trop facile. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -381,6 +520,16 @@
    "name": "S2 · Accumulation — Streetlifting volume",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Muscle-up technique",
      "sets": 6,
@@ -416,6 +565,34 @@
      "rpe": 8,
      "rest": 75,
      "cue": "Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge. 12 → 15. Charge à compléter."
+    },
+    {
+     "name": "Pompes lestées",
+     "sets": 3,
+     "reps": 10,
+     "kg": 10,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Pecs/triceps en appui de poussée, transfert direct sur les dips. 10 → 15 reps. Charge = lest (gilet ou disque). Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Curl marteau",
+     "sets": 3,
+     "reps": 12,
+     "kg": 12,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Brachial et avant-bras : force de tirage et de prise pour les tractions lourdes. 12 → 15 reps. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Front lever isométrique",
+     "sets": 3,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Force de dépression des omoplates et gainage, utile en traction et au muscle-up. Position la plus dure que tu tiens proprement (tuck, advanced tuck…).",
+     "unit": "sec"
     }
    ]
   },
@@ -424,6 +601,16 @@
    "name": "S2 · Accumulation — Squat technique & haut du corps",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Squat pause 2 s",
      "sets": 3,
@@ -459,6 +646,42 @@
      "rpe": 7,
      "rest": 60,
      "cue": "Santé des épaules. Charge à compléter."
+    },
+    {
+     "name": "Fentes marchées",
+     "sets": 3,
+     "reps": 10,
+     "kg": 12,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Stabilité du genou et de la hanche pour le squat. 10 pas par jambe, haltères. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Leg curl",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 75,
+     "cue": "Ischios : équilibre et protection du genou au squat. 12 → 15 reps. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Rotations externes poulie",
+     "sets": 3,
+     "reps": 15,
+     "kg": 0,
+     "rpe": 7,
+     "rest": 60,
+     "cue": "Coiffe des rotateurs : protège les épaules sur les dips lestés et le muscle-up. Coude collé au corps. Charge à compléter."
+    },
+    {
+     "name": "Crunch à la poulie",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Abdos. 12 → 15 reps, enroule le buste, bassin fixe. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -468,13 +691,23 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Muscle-up lesté",
      "sets": 6,
      "reps": 1,
      "kg": 2.5,
      "rpe": 7.5,
      "rest": 150,
-     "cue": "Échauffement 10-15 min + montée progressive. Singles propres et explosifs, transition rapide. Charge = lest ajouté. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge."
+     "cue": "Montée progressive. Singles propres et explosifs, transition rapide. Charge = lest ajouté. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge."
     },
     {
      "name": "Tractions lestées",
@@ -511,6 +744,25 @@
      "rpe": 8,
      "rest": 75,
      "cue": "Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge. 10 → 12."
+    },
+    {
+     "name": "Face pull",
+     "sets": 3,
+     "reps": 15,
+     "kg": 0,
+     "rpe": 7,
+     "rest": 60,
+     "cue": "Santé des épaules et position scapulaire en traction. Charge à compléter."
+    },
+    {
+     "name": "Front lever isométrique",
+     "sets": 4,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Force de dépression des omoplates et gainage, utile en traction et au muscle-up. Position la plus dure que tu tiens proprement (tuck, advanced tuck…).",
+     "unit": "sec"
     }
    ]
   },
@@ -520,13 +772,23 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Dips lestés",
      "sets": 5,
      "reps": 4,
      "kg": 26.25,
      "rpe": 7.5,
      "rest": 210,
-     "cue": "Échauffement 10-15 min + montée progressive. Charge = lest ajouté. Épaules sous les coudes en bas. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge."
+     "cue": "Montée progressive. Charge = lest ajouté. Épaules sous les coudes en bas. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge."
     },
     {
      "name": "Squat",
@@ -536,6 +798,51 @@
      "rpe": 7.0,
      "rest": 150,
      "cue": "Volume, vitesse constante à la remontée. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge."
+    },
+    {
+     "name": "Développé couché haltères",
+     "sets": 3,
+     "reps": 8,
+     "kg": 22,
+     "rpe": 8,
+     "rest": 120,
+     "cue": "Pecs, muscles moteurs des dips. 8 → 10 reps, omoplates serrées. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Extension triceps barre au front",
+     "sets": 3,
+     "reps": 10,
+     "kg": 20,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Triceps (longue portion) : la fin de poussée des dips. 10 → 12 reps, coudes fixes. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Presse à cuisses",
+     "sets": 3,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 120,
+     "cue": "Volume quadriceps en complément du squat, sans charger le dos. 10 → 12 reps. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Leg extension",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 75,
+     "cue": "Quadriceps : force de remontée au squat. 12 → 15 reps, 1 s en haut. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Crunch à la poulie",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Abdos. 12 → 15 reps, enroule le buste, bassin fixe. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -544,6 +851,16 @@
    "name": "S3 · Accumulation — Hypertrophie haut du corps",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Développé incliné haltères",
      "sets": 3,
@@ -606,6 +923,24 @@
      "rpe": 8,
      "rest": 60,
      "cue": "Triceps. 12 → 15 reps, coudes fixes. Corde ou barre. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Développé militaire haltères",
+     "sets": 3,
+     "reps": 10,
+     "kg": 14,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Épaules (faisceau antérieur). 10 → 12 reps, assis, dos calé. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Pull-over poulie haute",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 75,
+     "cue": "Grand dorsal (largeur). 12 → 15 reps. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -615,13 +950,23 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Squat",
      "sets": 5,
      "reps": 5,
      "kg": 65.0,
      "rpe": 7.5,
      "rest": 180,
-     "cue": "Échauffement 10-15 min + montée progressive. Profondeur compétition. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge."
+     "cue": "Montée progressive. Profondeur compétition. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge."
     },
     {
      "name": "Soulevé de terre roumain",
@@ -651,14 +996,31 @@
      "cue": "Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge. Charge à compléter."
     },
     {
-     "name": "Gainage abdominal",
+     "name": "Crunch à la poulie",
      "sets": 3,
-     "reps": 45,
+     "reps": 12,
      "kg": 0,
-     "rpe": 7,
+     "rpe": 8,
      "rest": 60,
-     "cue": "Ajoute 5 s par semaine.",
-     "unit": "sec"
+     "cue": "Abdos. 12 → 15 reps, enroule le buste, bassin fixe. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Leg extension",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 75,
+     "cue": "Quadriceps : force de remontée au squat. 12 → 15 reps. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Extensions lombaires",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 7.5,
+     "rest": 75,
+     "cue": "Gainage du dos pour tenir le buste droit au squat lourd. 12 → 15 reps, lest contre la poitrine si trop facile. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -667,6 +1029,16 @@
    "name": "S3 · Accumulation — Streetlifting volume",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Muscle-up technique",
      "sets": 6,
@@ -702,6 +1074,34 @@
      "rpe": 8,
      "rest": 75,
      "cue": "Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge. 12 → 15. Charge à compléter."
+    },
+    {
+     "name": "Pompes lestées",
+     "sets": 3,
+     "reps": 10,
+     "kg": 10,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Pecs/triceps en appui de poussée, transfert direct sur les dips. 10 → 15 reps. Charge = lest (gilet ou disque). Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Curl marteau",
+     "sets": 3,
+     "reps": 12,
+     "kg": 12,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Brachial et avant-bras : force de tirage et de prise pour les tractions lourdes. 12 → 15 reps. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Front lever isométrique",
+     "sets": 3,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Force de dépression des omoplates et gainage, utile en traction et au muscle-up. Position la plus dure que tu tiens proprement (tuck, advanced tuck…).",
+     "unit": "sec"
     }
    ]
   },
@@ -710,6 +1110,16 @@
    "name": "S3 · Accumulation — Squat technique & haut du corps",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Squat pause 2 s",
      "sets": 3,
@@ -745,6 +1155,42 @@
      "rpe": 7,
      "rest": 60,
      "cue": "Santé des épaules. Charge à compléter."
+    },
+    {
+     "name": "Fentes marchées",
+     "sets": 3,
+     "reps": 10,
+     "kg": 12,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Stabilité du genou et de la hanche pour le squat. 10 pas par jambe, haltères. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Leg curl",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 75,
+     "cue": "Ischios : équilibre et protection du genou au squat. 12 → 15 reps. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Rotations externes poulie",
+     "sets": 3,
+     "reps": 15,
+     "kg": 0,
+     "rpe": 7,
+     "rest": 60,
+     "cue": "Coiffe des rotateurs : protège les épaules sur les dips lestés et le muscle-up. Coude collé au corps. Charge à compléter."
+    },
+    {
+     "name": "Crunch à la poulie",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Abdos. 12 → 15 reps, enroule le buste, bassin fixe. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -754,13 +1200,23 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Muscle-up lesté",
      "sets": 6,
      "reps": 1,
      "kg": 3.75,
      "rpe": 8,
      "rest": 150,
-     "cue": "Échauffement 10-15 min + montée progressive. Singles propres et explosifs, transition rapide. Charge = lest ajouté. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge."
+     "cue": "Montée progressive. Singles propres et explosifs, transition rapide. Charge = lest ajouté. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge."
     },
     {
      "name": "Tractions lestées",
@@ -797,6 +1253,25 @@
      "rpe": 8,
      "rest": 75,
      "cue": "Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge. 10 → 12."
+    },
+    {
+     "name": "Face pull",
+     "sets": 3,
+     "reps": 15,
+     "kg": 0,
+     "rpe": 7,
+     "rest": 60,
+     "cue": "Santé des épaules et position scapulaire en traction. Charge à compléter."
+    },
+    {
+     "name": "Front lever isométrique",
+     "sets": 4,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Force de dépression des omoplates et gainage, utile en traction et au muscle-up. Position la plus dure que tu tiens proprement (tuck, advanced tuck…).",
+     "unit": "sec"
     }
    ]
   },
@@ -806,13 +1281,23 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Dips lestés",
      "sets": 5,
      "reps": 4,
      "kg": 28.75,
      "rpe": 8,
      "rest": 210,
-     "cue": "Échauffement 10-15 min + montée progressive. Charge = lest ajouté. Épaules sous les coudes en bas. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge."
+     "cue": "Montée progressive. Charge = lest ajouté. Épaules sous les coudes en bas. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge."
     },
     {
      "name": "Squat",
@@ -822,6 +1307,51 @@
      "rpe": 7.5,
      "rest": 150,
      "cue": "Volume, vitesse constante à la remontée. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge."
+    },
+    {
+     "name": "Développé couché haltères",
+     "sets": 3,
+     "reps": 8,
+     "kg": 22,
+     "rpe": 8,
+     "rest": 120,
+     "cue": "Pecs, muscles moteurs des dips. 8 → 10 reps, omoplates serrées. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Extension triceps barre au front",
+     "sets": 3,
+     "reps": 10,
+     "kg": 20,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Triceps (longue portion) : la fin de poussée des dips. 10 → 12 reps, coudes fixes. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Presse à cuisses",
+     "sets": 3,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 120,
+     "cue": "Volume quadriceps en complément du squat, sans charger le dos. 10 → 12 reps. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Leg extension",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 75,
+     "cue": "Quadriceps : force de remontée au squat. 12 → 15 reps, 1 s en haut. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Crunch à la poulie",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Abdos. 12 → 15 reps, enroule le buste, bassin fixe. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -830,6 +1360,16 @@
    "name": "S4 · Accumulation — Hypertrophie haut du corps",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Développé incliné haltères",
      "sets": 3,
@@ -892,6 +1432,24 @@
      "rpe": 8,
      "rest": 60,
      "cue": "Triceps. 12 → 15 reps, coudes fixes. Corde ou barre. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Développé militaire haltères",
+     "sets": 3,
+     "reps": 10,
+     "kg": 14,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Épaules (faisceau antérieur). 10 → 12 reps, assis, dos calé. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Pull-over poulie haute",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 75,
+     "cue": "Grand dorsal (largeur). 12 → 15 reps. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -901,13 +1459,23 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Squat",
      "sets": 5,
      "reps": 4,
      "kg": 65.0,
      "rpe": 8,
      "rest": 180,
-     "cue": "Échauffement 10-15 min + montée progressive. Profondeur compétition. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge."
+     "cue": "Montée progressive. Profondeur compétition. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge."
     },
     {
      "name": "Soulevé de terre roumain",
@@ -937,14 +1505,31 @@
      "cue": "Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge. Charge à compléter."
     },
     {
-     "name": "Gainage abdominal",
+     "name": "Crunch à la poulie",
      "sets": 3,
-     "reps": 45,
+     "reps": 12,
      "kg": 0,
-     "rpe": 7,
+     "rpe": 8,
      "rest": 60,
-     "cue": "Ajoute 5 s par semaine.",
-     "unit": "sec"
+     "cue": "Abdos. 12 → 15 reps, enroule le buste, bassin fixe. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Leg extension",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 75,
+     "cue": "Quadriceps : force de remontée au squat. 12 → 15 reps. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Extensions lombaires",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 7.5,
+     "rest": 75,
+     "cue": "Gainage du dos pour tenir le buste droit au squat lourd. 12 → 15 reps, lest contre la poitrine si trop facile. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -953,6 +1538,16 @@
    "name": "S4 · Accumulation — Streetlifting volume",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Muscle-up technique",
      "sets": 6,
@@ -988,6 +1583,34 @@
      "rpe": 8,
      "rest": 75,
      "cue": "Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge. 12 → 15. Charge à compléter."
+    },
+    {
+     "name": "Pompes lestées",
+     "sets": 3,
+     "reps": 10,
+     "kg": 10,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Pecs/triceps en appui de poussée, transfert direct sur les dips. 10 → 15 reps. Charge = lest (gilet ou disque). Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Curl marteau",
+     "sets": 3,
+     "reps": 12,
+     "kg": 12,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Brachial et avant-bras : force de tirage et de prise pour les tractions lourdes. 12 → 15 reps. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Front lever isométrique",
+     "sets": 3,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Force de dépression des omoplates et gainage, utile en traction et au muscle-up. Position la plus dure que tu tiens proprement (tuck, advanced tuck…).",
+     "unit": "sec"
     }
    ]
   },
@@ -996,6 +1619,16 @@
    "name": "S4 · Accumulation — Squat technique & haut du corps",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Squat pause 2 s",
      "sets": 3,
@@ -1031,6 +1664,42 @@
      "rpe": 7,
      "rest": 60,
      "cue": "Santé des épaules. Charge à compléter."
+    },
+    {
+     "name": "Fentes marchées",
+     "sets": 3,
+     "reps": 10,
+     "kg": 12,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Stabilité du genou et de la hanche pour le squat. 10 pas par jambe, haltères. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Leg curl",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 75,
+     "cue": "Ischios : équilibre et protection du genou au squat. 12 → 15 reps. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Rotations externes poulie",
+     "sets": 3,
+     "reps": 15,
+     "kg": 0,
+     "rpe": 7,
+     "rest": 60,
+     "cue": "Coiffe des rotateurs : protège les épaules sur les dips lestés et le muscle-up. Coude collé au corps. Charge à compléter."
+    },
+    {
+     "name": "Crunch à la poulie",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Abdos. 12 → 15 reps, enroule le buste, bassin fixe. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -1040,13 +1709,23 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Muscle-up lesté",
      "sets": 4,
      "reps": 1,
      "kg": 5.0,
      "rpe": 8,
      "rest": 180,
-     "cue": "Échauffement 10-15 min + montée progressive. Monte jusqu’à un single à RPE 8 (pas plus). Je recalcule la suite du programme à partir de ce chiffre. Charge = lest ajouté."
+     "cue": "Montée progressive. Monte jusqu’à un single à RPE 8 (pas plus). Je recalcule la suite du programme à partir de ce chiffre. Charge = lest ajouté."
     },
     {
      "name": "Tractions lestées",
@@ -1083,13 +1762,23 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Dips lestés",
      "sets": 4,
      "reps": 1,
      "kg": 37.5,
      "rpe": 8,
      "rest": 210,
-     "cue": "Échauffement 10-15 min + montée progressive. Monte jusqu’à un single à RPE 8. Charge = lest ajouté."
+     "cue": "Montée progressive. Monte jusqu’à un single à RPE 8. Charge = lest ajouté."
     },
     {
      "name": "Squat",
@@ -1125,6 +1814,16 @@
    "name": "S5 · Décharge & recalibrage — Full body léger",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Squat pause 2 s",
      "sets": 2,
@@ -1178,13 +1877,54 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Muscle-up lesté",
-     "sets": 5,
+     "sets": 1,
      "reps": 1,
      "kg": 3.75,
-     "rpe": 8,
+     "rpe": 8.0,
      "rest": 180,
-     "cue": "Série lourde : 1 × 1 à RPE 8 (93 % du max), puis 4 × 1 à 90 %. Charge = lest ajouté. Si le single lourd dépasse RPE 8,5, fais les singles suivants 1,25 kg plus léger.",
+     "cue": "Série lourde : 1 × 1 à RPE 8 (93 % du max). Charge = lest ajouté. Si le single lourd dépasse RPE 8,5, fais les singles suivants 1,25 kg plus léger.",
+     "plan": [
+      [
+       3.75,
+       1
+      ],
+      [
+       1.25,
+       1
+      ],
+      [
+       1.25,
+       1
+      ],
+      [
+       1.25,
+       1
+      ],
+      [
+       1.25,
+       1
+      ]
+     ]
+    },
+    {
+     "name": "Muscle-up lesté",
+     "sets": 4,
+     "reps": 1,
+     "kg": 2.5,
+     "rpe": 7.0,
+     "rest": 180,
+     "cue": "Séries de travail à 90 % du max (≈ 2,5 kg). Charge = lest ajouté. Si le single lourd dépasse RPE 8,5, fais les singles suivants 1,25 kg plus léger.",
      "plan": [
       [
        3.75,
@@ -1210,12 +1950,43 @@
     },
     {
      "name": "Tractions lestées",
-     "sets": 5,
+     "sets": 1,
      "reps": 1,
      "kg": 32.5,
-     "rpe": 8,
+     "rpe": 8.0,
      "rest": 210,
-     "cue": "Série lourde : 1 × 1 à RPE 8 (87.5 % du max), puis 4 × 3 à 82.5 %. Charge = lest ajouté. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
+     "cue": "Série lourde : 1 × 1 à RPE 8 (87.5 % du max). Charge = lest ajouté. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
+     "plan": [
+      [
+       32.5,
+       1
+      ],
+      [
+       27.5,
+       3
+      ],
+      [
+       27.5,
+       3
+      ],
+      [
+       27.5,
+       3
+      ],
+      [
+       27.5,
+       3
+      ]
+     ]
+    },
+    {
+     "name": "Tractions lestées",
+     "sets": 4,
+     "reps": 3,
+     "kg": 30.0,
+     "rpe": 7.0,
+     "rest": 210,
+     "cue": "Séries de travail à 82.5 % du max (≈ 30 kg). Charge = lest ajouté. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
      "plan": [
       [
        32.5,
@@ -1256,6 +2027,25 @@
      "rpe": 8,
      "rest": 75,
      "cue": "Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge. 8 → 10."
+    },
+    {
+     "name": "Face pull",
+     "sets": 3,
+     "reps": 15,
+     "kg": 0,
+     "rpe": 7,
+     "rest": 60,
+     "cue": "Santé des épaules et position scapulaire en traction. Charge à compléter."
+    },
+    {
+     "name": "Front lever isométrique",
+     "sets": 4,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Force de dépression des omoplates et gainage, utile en traction et au muscle-up. Position la plus dure que tu tiens proprement (tuck, advanced tuck…).",
+     "unit": "sec"
     }
    ]
   },
@@ -1265,13 +2055,54 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Dips lestés",
-     "sets": 5,
+     "sets": 1,
      "reps": 1,
      "kg": 41.25,
-     "rpe": 8,
+     "rpe": 8.0,
      "rest": 210,
-     "cue": "Série lourde : 1 × 1 à RPE 8 (87.5 % du max), puis 4 × 3 à 82.5 %. Charge = lest ajouté. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
+     "cue": "Série lourde : 1 × 1 à RPE 8 (87.5 % du max). Charge = lest ajouté. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
+     "plan": [
+      [
+       41.25,
+       1
+      ],
+      [
+       35.0,
+       3
+      ],
+      [
+       35.0,
+       3
+      ],
+      [
+       35.0,
+       3
+      ],
+      [
+       35.0,
+       3
+      ]
+     ]
+    },
+    {
+     "name": "Dips lestés",
+     "sets": 4,
+     "reps": 3,
+     "kg": 38.75,
+     "rpe": 7.0,
+     "rest": 210,
+     "cue": "Séries de travail à 82.5 % du max (≈ 38,75 kg). Charge = lest ajouté. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
      "plan": [
       [
        41.25,
@@ -1303,6 +2134,51 @@
      "rpe": 7.5,
      "rest": 150,
      "cue": "Volume. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge."
+    },
+    {
+     "name": "Développé couché haltères",
+     "sets": 3,
+     "reps": 8,
+     "kg": 22,
+     "rpe": 8,
+     "rest": 120,
+     "cue": "Pecs, muscles moteurs des dips. 8 → 10 reps, omoplates serrées. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Extension triceps barre au front",
+     "sets": 3,
+     "reps": 10,
+     "kg": 20,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Triceps (longue portion) : la fin de poussée des dips. 10 → 12 reps, coudes fixes. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Presse à cuisses",
+     "sets": 3,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 120,
+     "cue": "Volume quadriceps en complément du squat, sans charger le dos. 10 → 12 reps. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Leg extension",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 75,
+     "cue": "Quadriceps : force de remontée au squat. 12 → 15 reps, 1 s en haut. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Crunch à la poulie",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Abdos. 12 → 15 reps, enroule le buste, bassin fixe. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -1311,6 +2187,16 @@
    "name": "S6 · Intensification — Hypertrophie haut du corps",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Développé incliné haltères",
      "sets": 3,
@@ -1373,6 +2259,24 @@
      "rpe": 8.5,
      "rest": 60,
      "cue": "Triceps. 10 → 13 reps, coudes fixes. Corde ou barre. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Développé militaire haltères",
+     "sets": 3,
+     "reps": 10,
+     "kg": 14,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Épaules (faisceau antérieur). 10 → 12 reps, assis, dos calé. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Pull-over poulie haute",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 75,
+     "cue": "Grand dorsal (largeur). 12 → 15 reps. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -1382,13 +2286,54 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Squat",
-     "sets": 5,
+     "sets": 1,
      "reps": 1,
      "kg": 80.0,
-     "rpe": 8,
+     "rpe": 8.0,
      "rest": 210,
-     "cue": "Série lourde : 1 × 1 à RPE 8 (87.5 % du max), puis 4 × 3 à 82.5 %. Profondeur compétition. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
+     "cue": "Série lourde : 1 × 1 à RPE 8 (87.5 % du max). Profondeur compétition. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
+     "plan": [
+      [
+       80.0,
+       1
+      ],
+      [
+       77.5,
+       3
+      ],
+      [
+       77.5,
+       3
+      ],
+      [
+       77.5,
+       3
+      ],
+      [
+       77.5,
+       3
+      ]
+     ]
+    },
+    {
+     "name": "Squat",
+     "sets": 4,
+     "reps": 3,
+     "kg": 75.0,
+     "rpe": 7.0,
+     "rest": 210,
+     "cue": "Séries de travail à 82.5 % du max (≈ 75 kg). Profondeur compétition. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
      "plan": [
       [
        80.0,
@@ -1431,14 +2376,31 @@
      "cue": "8 par jambe. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     },
     {
-     "name": "Gainage abdominal",
+     "name": "Crunch à la poulie",
      "sets": 3,
-     "reps": 50,
+     "reps": 12,
      "kg": 0,
-     "rpe": 7,
+     "rpe": 8,
      "rest": 60,
-     "cue": "Gainage ventral.",
-     "unit": "sec"
+     "cue": "Abdos. 12 → 15 reps, enroule le buste, bassin fixe. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Leg extension",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 75,
+     "cue": "Quadriceps : force de remontée au squat. 12 → 15 reps. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Extensions lombaires",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 7.5,
+     "rest": 75,
+     "cue": "Gainage du dos pour tenir le buste droit au squat lourd. 12 → 15 reps, lest contre la poitrine si trop facile. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -1447,6 +2409,16 @@
    "name": "S6 · Intensification — Streetlifting volume",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Muscle-up technique",
      "sets": 5,
@@ -1482,6 +2454,34 @@
      "rpe": 8,
      "rest": 75,
      "cue": "Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge. Charge à compléter."
+    },
+    {
+     "name": "Pompes lestées",
+     "sets": 3,
+     "reps": 10,
+     "kg": 10,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Pecs/triceps en appui de poussée, transfert direct sur les dips. 10 → 15 reps. Charge = lest (gilet ou disque). Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Curl marteau",
+     "sets": 3,
+     "reps": 12,
+     "kg": 12,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Brachial et avant-bras : force de tirage et de prise pour les tractions lourdes. 12 → 15 reps. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Front lever isométrique",
+     "sets": 3,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Force de dépression des omoplates et gainage, utile en traction et au muscle-up. Position la plus dure que tu tiens proprement (tuck, advanced tuck…).",
+     "unit": "sec"
     }
    ]
   },
@@ -1490,6 +2490,16 @@
    "name": "S6 · Intensification — Squat technique & haut du corps",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Squat pause 2 s",
      "sets": 3,
@@ -1525,6 +2535,42 @@
      "rpe": 7,
      "rest": 60,
      "cue": "Charge à compléter."
+    },
+    {
+     "name": "Fentes marchées",
+     "sets": 3,
+     "reps": 10,
+     "kg": 12,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Stabilité du genou et de la hanche pour le squat. 10 pas par jambe, haltères. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Leg curl",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 75,
+     "cue": "Ischios : équilibre et protection du genou au squat. 12 → 15 reps. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Rotations externes poulie",
+     "sets": 3,
+     "reps": 15,
+     "kg": 0,
+     "rpe": 7,
+     "rest": 60,
+     "cue": "Coiffe des rotateurs : protège les épaules sur les dips lestés et le muscle-up. Coude collé au corps. Charge à compléter."
+    },
+    {
+     "name": "Crunch à la poulie",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Abdos. 12 → 15 reps, enroule le buste, bassin fixe. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -1534,13 +2580,54 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Muscle-up lesté",
-     "sets": 5,
+     "sets": 1,
      "reps": 1,
      "kg": 5.0,
-     "rpe": 8,
+     "rpe": 8.0,
      "rest": 180,
-     "cue": "Série lourde : 1 × 1 à RPE 8 (95 % du max), puis 4 × 1 à 91 %. Charge = lest ajouté. Si le single lourd dépasse RPE 8,5, fais les singles suivants 1,25 kg plus léger.",
+     "cue": "Série lourde : 1 × 1 à RPE 8 (95 % du max). Charge = lest ajouté. Si le single lourd dépasse RPE 8,5, fais les singles suivants 1,25 kg plus léger.",
+     "plan": [
+      [
+       5.0,
+       1
+      ],
+      [
+       2.5,
+       1
+      ],
+      [
+       2.5,
+       1
+      ],
+      [
+       2.5,
+       1
+      ],
+      [
+       2.5,
+       1
+      ]
+     ]
+    },
+    {
+     "name": "Muscle-up lesté",
+     "sets": 4,
+     "reps": 1,
+     "kg": 3.75,
+     "rpe": 7.0,
+     "rest": 180,
+     "cue": "Séries de travail à 91 % du max (≈ 3,75 kg). Charge = lest ajouté. Si le single lourd dépasse RPE 8,5, fais les singles suivants 1,25 kg plus léger.",
      "plan": [
       [
        5.0,
@@ -1566,12 +2653,43 @@
     },
     {
      "name": "Tractions lestées",
-     "sets": 5,
+     "sets": 1,
      "reps": 1,
      "kg": 35.0,
-     "rpe": 8,
+     "rpe": 8.0,
      "rest": 210,
-     "cue": "Série lourde : 1 × 1 à RPE 8 (90 % du max), puis 4 × 3 à 85 %. Charge = lest ajouté. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
+     "cue": "Série lourde : 1 × 1 à RPE 8 (90 % du max). Charge = lest ajouté. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
+     "plan": [
+      [
+       35.0,
+       1
+      ],
+      [
+       30.0,
+       3
+      ],
+      [
+       30.0,
+       3
+      ],
+      [
+       30.0,
+       3
+      ],
+      [
+       30.0,
+       3
+      ]
+     ]
+    },
+    {
+     "name": "Tractions lestées",
+     "sets": 4,
+     "reps": 3,
+     "kg": 32.5,
+     "rpe": 7.0,
+     "rest": 210,
+     "cue": "Séries de travail à 85 % du max (≈ 32,5 kg). Charge = lest ajouté. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
      "plan": [
       [
        35.0,
@@ -1612,6 +2730,25 @@
      "rpe": 8,
      "rest": 75,
      "cue": "Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge. 8 → 10."
+    },
+    {
+     "name": "Face pull",
+     "sets": 3,
+     "reps": 15,
+     "kg": 0,
+     "rpe": 7,
+     "rest": 60,
+     "cue": "Santé des épaules et position scapulaire en traction. Charge à compléter."
+    },
+    {
+     "name": "Front lever isométrique",
+     "sets": 4,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Force de dépression des omoplates et gainage, utile en traction et au muscle-up. Position la plus dure que tu tiens proprement (tuck, advanced tuck…).",
+     "unit": "sec"
     }
    ]
   },
@@ -1621,13 +2758,54 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Dips lestés",
-     "sets": 5,
+     "sets": 1,
      "reps": 1,
      "kg": 43.75,
-     "rpe": 8,
+     "rpe": 8.0,
      "rest": 210,
-     "cue": "Série lourde : 1 × 1 à RPE 8 (90 % du max), puis 4 × 3 à 85 %. Charge = lest ajouté. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
+     "cue": "Série lourde : 1 × 1 à RPE 8 (90 % du max). Charge = lest ajouté. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
+     "plan": [
+      [
+       43.75,
+       1
+      ],
+      [
+       37.5,
+       3
+      ],
+      [
+       37.5,
+       3
+      ],
+      [
+       37.5,
+       3
+      ],
+      [
+       37.5,
+       3
+      ]
+     ]
+    },
+    {
+     "name": "Dips lestés",
+     "sets": 4,
+     "reps": 3,
+     "kg": 41.25,
+     "rpe": 7.0,
+     "rest": 210,
+     "cue": "Séries de travail à 85 % du max (≈ 41,25 kg). Charge = lest ajouté. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
      "plan": [
       [
        43.75,
@@ -1659,6 +2837,51 @@
      "rpe": 7.5,
      "rest": 150,
      "cue": "Volume. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge."
+    },
+    {
+     "name": "Développé couché haltères",
+     "sets": 3,
+     "reps": 8,
+     "kg": 22,
+     "rpe": 8,
+     "rest": 120,
+     "cue": "Pecs, muscles moteurs des dips. 8 → 10 reps, omoplates serrées. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Extension triceps barre au front",
+     "sets": 3,
+     "reps": 10,
+     "kg": 20,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Triceps (longue portion) : la fin de poussée des dips. 10 → 12 reps, coudes fixes. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Presse à cuisses",
+     "sets": 3,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 120,
+     "cue": "Volume quadriceps en complément du squat, sans charger le dos. 10 → 12 reps. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Leg extension",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 75,
+     "cue": "Quadriceps : force de remontée au squat. 12 → 15 reps, 1 s en haut. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Crunch à la poulie",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Abdos. 12 → 15 reps, enroule le buste, bassin fixe. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -1667,6 +2890,16 @@
    "name": "S7 · Intensification — Hypertrophie haut du corps",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Développé incliné haltères",
      "sets": 3,
@@ -1729,6 +2962,24 @@
      "rpe": 8.5,
      "rest": 60,
      "cue": "Triceps. 10 → 13 reps, coudes fixes. Corde ou barre. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Développé militaire haltères",
+     "sets": 3,
+     "reps": 10,
+     "kg": 14,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Épaules (faisceau antérieur). 10 → 12 reps, assis, dos calé. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Pull-over poulie haute",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 75,
+     "cue": "Grand dorsal (largeur). 12 → 15 reps. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -1738,13 +2989,54 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Squat",
-     "sets": 5,
+     "sets": 1,
      "reps": 1,
      "kg": 82.5,
-     "rpe": 8,
+     "rpe": 8.0,
      "rest": 210,
-     "cue": "Série lourde : 1 × 1 à RPE 8 (90 % du max), puis 4 × 3 à 85 %. Profondeur compétition. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
+     "cue": "Série lourde : 1 × 1 à RPE 8 (90 % du max). Profondeur compétition. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
+     "plan": [
+      [
+       82.5,
+       1
+      ],
+      [
+       77.5,
+       3
+      ],
+      [
+       77.5,
+       3
+      ],
+      [
+       77.5,
+       3
+      ],
+      [
+       77.5,
+       3
+      ]
+     ]
+    },
+    {
+     "name": "Squat",
+     "sets": 4,
+     "reps": 3,
+     "kg": 77.5,
+     "rpe": 7.0,
+     "rest": 210,
+     "cue": "Séries de travail à 85 % du max (≈ 77,5 kg). Profondeur compétition. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
      "plan": [
       [
        82.5,
@@ -1787,14 +3079,31 @@
      "cue": "8 par jambe. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     },
     {
-     "name": "Gainage abdominal",
+     "name": "Crunch à la poulie",
      "sets": 3,
-     "reps": 50,
+     "reps": 12,
      "kg": 0,
-     "rpe": 7,
+     "rpe": 8,
      "rest": 60,
-     "cue": "Gainage ventral.",
-     "unit": "sec"
+     "cue": "Abdos. 12 → 15 reps, enroule le buste, bassin fixe. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Leg extension",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 75,
+     "cue": "Quadriceps : force de remontée au squat. 12 → 15 reps. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Extensions lombaires",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 7.5,
+     "rest": 75,
+     "cue": "Gainage du dos pour tenir le buste droit au squat lourd. 12 → 15 reps, lest contre la poitrine si trop facile. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -1803,6 +3112,16 @@
    "name": "S7 · Intensification — Streetlifting volume",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Muscle-up technique",
      "sets": 5,
@@ -1838,6 +3157,34 @@
      "rpe": 8,
      "rest": 75,
      "cue": "Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge. Charge à compléter."
+    },
+    {
+     "name": "Pompes lestées",
+     "sets": 3,
+     "reps": 10,
+     "kg": 10,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Pecs/triceps en appui de poussée, transfert direct sur les dips. 10 → 15 reps. Charge = lest (gilet ou disque). Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Curl marteau",
+     "sets": 3,
+     "reps": 12,
+     "kg": 12,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Brachial et avant-bras : force de tirage et de prise pour les tractions lourdes. 12 → 15 reps. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Front lever isométrique",
+     "sets": 3,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Force de dépression des omoplates et gainage, utile en traction et au muscle-up. Position la plus dure que tu tiens proprement (tuck, advanced tuck…).",
+     "unit": "sec"
     }
    ]
   },
@@ -1846,6 +3193,16 @@
    "name": "S7 · Intensification — Squat technique & haut du corps",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Squat pause 2 s",
      "sets": 3,
@@ -1881,6 +3238,42 @@
      "rpe": 7,
      "rest": 60,
      "cue": "Charge à compléter."
+    },
+    {
+     "name": "Fentes marchées",
+     "sets": 3,
+     "reps": 10,
+     "kg": 12,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Stabilité du genou et de la hanche pour le squat. 10 pas par jambe, haltères. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Leg curl",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 75,
+     "cue": "Ischios : équilibre et protection du genou au squat. 12 → 15 reps. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Rotations externes poulie",
+     "sets": 3,
+     "reps": 15,
+     "kg": 0,
+     "rpe": 7,
+     "rest": 60,
+     "cue": "Coiffe des rotateurs : protège les épaules sur les dips lestés et le muscle-up. Coude collé au corps. Charge à compléter."
+    },
+    {
+     "name": "Crunch à la poulie",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Abdos. 12 → 15 reps, enroule le buste, bassin fixe. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -1890,13 +3283,54 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Muscle-up lesté",
-     "sets": 5,
+     "sets": 1,
      "reps": 1,
      "kg": 6.25,
-     "rpe": 8,
+     "rpe": 8.0,
      "rest": 180,
-     "cue": "Série lourde : 1 × 1 à RPE 8 (97 % du max), puis 4 × 1 à 92 %. Charge = lest ajouté. Si le single lourd dépasse RPE 8,5, fais les singles suivants 1,25 kg plus léger.",
+     "cue": "Série lourde : 1 × 1 à RPE 8 (97 % du max). Charge = lest ajouté. Si le single lourd dépasse RPE 8,5, fais les singles suivants 1,25 kg plus léger.",
+     "plan": [
+      [
+       6.25,
+       1
+      ],
+      [
+       2.5,
+       1
+      ],
+      [
+       2.5,
+       1
+      ],
+      [
+       2.5,
+       1
+      ],
+      [
+       2.5,
+       1
+      ]
+     ]
+    },
+    {
+     "name": "Muscle-up lesté",
+     "sets": 4,
+     "reps": 1,
+     "kg": 5.0,
+     "rpe": 7.0,
+     "rest": 180,
+     "cue": "Séries de travail à 92 % du max (≈ 5 kg). Charge = lest ajouté. Si le single lourd dépasse RPE 8,5, fais les singles suivants 1,25 kg plus léger.",
      "plan": [
       [
        6.25,
@@ -1922,12 +3356,43 @@
     },
     {
      "name": "Tractions lestées",
-     "sets": 5,
+     "sets": 1,
      "reps": 1,
      "kg": 38.75,
-     "rpe": 8,
+     "rpe": 8.0,
      "rest": 210,
-     "cue": "Série lourde : 1 × 1 à RPE 8 (92.5 % du max), puis 4 × 3 à 87.5 %. Charge = lest ajouté. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
+     "cue": "Série lourde : 1 × 1 à RPE 8 (92.5 % du max). Charge = lest ajouté. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
+     "plan": [
+      [
+       38.75,
+       1
+      ],
+      [
+       32.5,
+       3
+      ],
+      [
+       32.5,
+       3
+      ],
+      [
+       32.5,
+       3
+      ],
+      [
+       32.5,
+       3
+      ]
+     ]
+    },
+    {
+     "name": "Tractions lestées",
+     "sets": 4,
+     "reps": 3,
+     "kg": 36.25,
+     "rpe": 7.0,
+     "rest": 210,
+     "cue": "Séries de travail à 87.5 % du max (≈ 36,25 kg). Charge = lest ajouté. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
      "plan": [
       [
        38.75,
@@ -1968,6 +3433,25 @@
      "rpe": 8,
      "rest": 75,
      "cue": "Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge. 8 → 10."
+    },
+    {
+     "name": "Face pull",
+     "sets": 3,
+     "reps": 15,
+     "kg": 0,
+     "rpe": 7,
+     "rest": 60,
+     "cue": "Santé des épaules et position scapulaire en traction. Charge à compléter."
+    },
+    {
+     "name": "Front lever isométrique",
+     "sets": 4,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Force de dépression des omoplates et gainage, utile en traction et au muscle-up. Position la plus dure que tu tiens proprement (tuck, advanced tuck…).",
+     "unit": "sec"
     }
    ]
   },
@@ -1977,13 +3461,54 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Dips lestés",
-     "sets": 5,
+     "sets": 1,
      "reps": 1,
      "kg": 46.25,
-     "rpe": 8,
+     "rpe": 8.0,
      "rest": 210,
-     "cue": "Série lourde : 1 × 1 à RPE 8 (92.5 % du max), puis 4 × 3 à 87.5 %. Charge = lest ajouté. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
+     "cue": "Série lourde : 1 × 1 à RPE 8 (92.5 % du max). Charge = lest ajouté. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
+     "plan": [
+      [
+       46.25,
+       1
+      ],
+      [
+       40.0,
+       3
+      ],
+      [
+       40.0,
+       3
+      ],
+      [
+       40.0,
+       3
+      ],
+      [
+       40.0,
+       3
+      ]
+     ]
+    },
+    {
+     "name": "Dips lestés",
+     "sets": 4,
+     "reps": 3,
+     "kg": 43.75,
+     "rpe": 7.0,
+     "rest": 210,
+     "cue": "Séries de travail à 87.5 % du max (≈ 43,75 kg). Charge = lest ajouté. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
      "plan": [
       [
        46.25,
@@ -2015,6 +3540,51 @@
      "rpe": 7.5,
      "rest": 150,
      "cue": "Volume. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge."
+    },
+    {
+     "name": "Développé couché haltères",
+     "sets": 3,
+     "reps": 8,
+     "kg": 22,
+     "rpe": 8,
+     "rest": 120,
+     "cue": "Pecs, muscles moteurs des dips. 8 → 10 reps, omoplates serrées. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Extension triceps barre au front",
+     "sets": 3,
+     "reps": 10,
+     "kg": 20,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Triceps (longue portion) : la fin de poussée des dips. 10 → 12 reps, coudes fixes. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Presse à cuisses",
+     "sets": 3,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 120,
+     "cue": "Volume quadriceps en complément du squat, sans charger le dos. 10 → 12 reps. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Leg extension",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 75,
+     "cue": "Quadriceps : force de remontée au squat. 12 → 15 reps, 1 s en haut. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Crunch à la poulie",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Abdos. 12 → 15 reps, enroule le buste, bassin fixe. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -2023,6 +3593,16 @@
    "name": "S8 · Intensification — Hypertrophie haut du corps",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Développé incliné haltères",
      "sets": 3,
@@ -2085,6 +3665,24 @@
      "rpe": 8.5,
      "rest": 60,
      "cue": "Triceps. 10 → 13 reps, coudes fixes. Corde ou barre. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Développé militaire haltères",
+     "sets": 3,
+     "reps": 10,
+     "kg": 14,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Épaules (faisceau antérieur). 10 → 12 reps, assis, dos calé. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Pull-over poulie haute",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 75,
+     "cue": "Grand dorsal (largeur). 12 → 15 reps. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -2094,13 +3692,54 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Squat",
-     "sets": 5,
+     "sets": 1,
      "reps": 1,
      "kg": 85.0,
-     "rpe": 8,
+     "rpe": 8.0,
      "rest": 210,
-     "cue": "Série lourde : 1 × 1 à RPE 8 (92.5 % du max), puis 4 × 3 à 87.5 %. Profondeur compétition. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
+     "cue": "Série lourde : 1 × 1 à RPE 8 (92.5 % du max). Profondeur compétition. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
+     "plan": [
+      [
+       85.0,
+       1
+      ],
+      [
+       80.0,
+       3
+      ],
+      [
+       80.0,
+       3
+      ],
+      [
+       80.0,
+       3
+      ],
+      [
+       80.0,
+       3
+      ]
+     ]
+    },
+    {
+     "name": "Squat",
+     "sets": 4,
+     "reps": 3,
+     "kg": 80.0,
+     "rpe": 7.0,
+     "rest": 210,
+     "cue": "Séries de travail à 87.5 % du max (≈ 80 kg). Profondeur compétition. Règle : si la dernière série est à RPE ≤ 6,5, +2,5 kg la semaine suivante ; si RPE ≥ 9,5, garde la charge.",
      "plan": [
       [
        85.0,
@@ -2143,14 +3782,31 @@
      "cue": "8 par jambe. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     },
     {
-     "name": "Gainage abdominal",
+     "name": "Crunch à la poulie",
      "sets": 3,
-     "reps": 50,
+     "reps": 12,
      "kg": 0,
-     "rpe": 7,
+     "rpe": 8,
      "rest": 60,
-     "cue": "Gainage ventral.",
-     "unit": "sec"
+     "cue": "Abdos. 12 → 15 reps, enroule le buste, bassin fixe. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Leg extension",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 75,
+     "cue": "Quadriceps : force de remontée au squat. 12 → 15 reps. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Extensions lombaires",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 7.5,
+     "rest": 75,
+     "cue": "Gainage du dos pour tenir le buste droit au squat lourd. 12 → 15 reps, lest contre la poitrine si trop facile. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -2159,6 +3815,16 @@
    "name": "S8 · Intensification — Streetlifting volume",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Muscle-up technique",
      "sets": 5,
@@ -2194,6 +3860,34 @@
      "rpe": 8,
      "rest": 75,
      "cue": "Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge. Charge à compléter."
+    },
+    {
+     "name": "Pompes lestées",
+     "sets": 3,
+     "reps": 10,
+     "kg": 10,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Pecs/triceps en appui de poussée, transfert direct sur les dips. 10 → 15 reps. Charge = lest (gilet ou disque). Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Curl marteau",
+     "sets": 3,
+     "reps": 12,
+     "kg": 12,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Brachial et avant-bras : force de tirage et de prise pour les tractions lourdes. 12 → 15 reps. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Front lever isométrique",
+     "sets": 3,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Force de dépression des omoplates et gainage, utile en traction et au muscle-up. Position la plus dure que tu tiens proprement (tuck, advanced tuck…).",
+     "unit": "sec"
     }
    ]
   },
@@ -2202,6 +3896,16 @@
    "name": "S8 · Intensification — Squat technique & haut du corps",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Squat pause 2 s",
      "sets": 3,
@@ -2237,6 +3941,42 @@
      "rpe": 7,
      "rest": 60,
      "cue": "Charge à compléter."
+    },
+    {
+     "name": "Fentes marchées",
+     "sets": 3,
+     "reps": 10,
+     "kg": 12,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Stabilité du genou et de la hanche pour le squat. 10 pas par jambe, haltères. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Leg curl",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 75,
+     "cue": "Ischios : équilibre et protection du genou au squat. 12 → 15 reps. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Rotations externes poulie",
+     "sets": 3,
+     "reps": 15,
+     "kg": 0,
+     "rpe": 7,
+     "rest": 60,
+     "cue": "Coiffe des rotateurs : protège les épaules sur les dips lestés et le muscle-up. Coude collé au corps. Charge à compléter."
+    },
+    {
+     "name": "Crunch à la poulie",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Abdos. 12 → 15 reps, enroule le buste, bassin fixe. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -2246,13 +3986,50 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Muscle-up lesté",
-     "sets": 4,
+     "sets": 1,
      "reps": 1,
      "kg": 8.75,
      "rpe": 8.5,
      "rest": 240,
-     "cue": "Série lourde : 1 × 1 à RPE 8.5 (97 % du max), puis 3 × 1 à 92 %. Charge = lest ajouté. Conditions de compétition : départ bras tendus, pas de mouvement parasite.",
+     "cue": "Série lourde : 1 × 1 à RPE 8.5 (97 % du max). Charge = lest ajouté. Conditions de compétition : départ bras tendus, pas de mouvement parasite.",
+     "plan": [
+      [
+       8.75,
+       1
+      ],
+      [
+       5.0,
+       1
+      ],
+      [
+       5.0,
+       1
+      ],
+      [
+       5.0,
+       1
+      ]
+     ]
+    },
+    {
+     "name": "Muscle-up lesté",
+     "sets": 3,
+     "reps": 1,
+     "kg": 7.5,
+     "rpe": 7.5,
+     "rest": 240,
+     "cue": "Séries de travail à 92 % du max (≈ 7,5 kg). Charge = lest ajouté. Conditions de compétition : départ bras tendus, pas de mouvement parasite.",
      "plan": [
       [
        8.75,
@@ -2274,12 +4051,39 @@
     },
     {
      "name": "Tractions lestées",
-     "sets": 4,
+     "sets": 1,
      "reps": 1,
      "kg": 41.25,
      "rpe": 8.5,
      "rest": 240,
-     "cue": "Série lourde : 1 × 1 à RPE 8.5 (92.5 % du max), puis 3 × 2 à 87.5 %. Charge = lest ajouté. Départ bras tendus immobile, menton nettement au-dessus de la barre.",
+     "cue": "Série lourde : 1 × 1 à RPE 8.5 (92.5 % du max). Charge = lest ajouté. Départ bras tendus immobile, menton nettement au-dessus de la barre.",
+     "plan": [
+      [
+       41.25,
+       1
+      ],
+      [
+       36.25,
+       2
+      ],
+      [
+       36.25,
+       2
+      ],
+      [
+       36.25,
+       2
+      ]
+     ]
+    },
+    {
+     "name": "Tractions lestées",
+     "sets": 3,
+     "reps": 2,
+     "kg": 38.75,
+     "rpe": 7.5,
+     "rest": 240,
+     "cue": "Séries de travail à 87.5 % du max (≈ 38,75 kg). Charge = lest ajouté. Départ bras tendus immobile, menton nettement au-dessus de la barre.",
      "plan": [
       [
        41.25,
@@ -2307,6 +4111,34 @@
      "rpe": 7.5,
      "rest": 90,
      "cue": "Entretien."
+    },
+    {
+     "name": "Tirage vertical",
+     "sets": 2,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 7.5,
+     "rest": 90,
+     "cue": "Entretien. Charge à compléter."
+    },
+    {
+     "name": "Face pull",
+     "sets": 2,
+     "reps": 15,
+     "kg": 0,
+     "rpe": 7,
+     "rest": 60,
+     "cue": "Santé des épaules et position scapulaire en traction. Charge à compléter."
+    },
+    {
+     "name": "Front lever isométrique",
+     "sets": 3,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Force de dépression des omoplates et gainage, utile en traction et au muscle-up. Position la plus dure que tu tiens proprement (tuck, advanced tuck…).",
+     "unit": "sec"
     }
    ]
   },
@@ -2316,13 +4148,50 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Dips lestés",
-     "sets": 4,
+     "sets": 1,
      "reps": 1,
      "kg": 51.25,
      "rpe": 8.5,
      "rest": 240,
-     "cue": "Série lourde : 1 × 1 à RPE 8.5 (92.5 % du max), puis 3 × 2 à 87.5 %. Charge = lest ajouté. Descente sous la ligne des coudes, verrouillage complet en haut.",
+     "cue": "Série lourde : 1 × 1 à RPE 8.5 (92.5 % du max). Charge = lest ajouté. Descente sous la ligne des coudes, verrouillage complet en haut.",
+     "plan": [
+      [
+       51.25,
+       1
+      ],
+      [
+       45.0,
+       2
+      ],
+      [
+       45.0,
+       2
+      ],
+      [
+       45.0,
+       2
+      ]
+     ]
+    },
+    {
+     "name": "Dips lestés",
+     "sets": 3,
+     "reps": 2,
+     "kg": 47.5,
+     "rpe": 7.5,
+     "rest": 240,
+     "cue": "Séries de travail à 87.5 % du max (≈ 47,5 kg). Charge = lest ajouté. Descente sous la ligne des coudes, verrouillage complet en haut.",
      "plan": [
       [
        51.25,
@@ -2350,6 +4219,42 @@
      "rpe": 7,
      "rest": 180,
      "cue": "Volume réduit."
+    },
+    {
+     "name": "Développé couché haltères",
+     "sets": 2,
+     "reps": 8,
+     "kg": 22,
+     "rpe": 7.5,
+     "rest": 120,
+     "cue": "Entretien pecs."
+    },
+    {
+     "name": "Extension triceps poulie",
+     "sets": 2,
+     "reps": 12,
+     "kg": 25,
+     "rpe": 7.5,
+     "rest": 60,
+     "cue": "Entretien triceps."
+    },
+    {
+     "name": "Leg extension",
+     "sets": 2,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 7.5,
+     "rest": 75,
+     "cue": "Entretien. Charge à compléter."
+    },
+    {
+     "name": "Crunch à la poulie",
+     "sets": 2,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Abdos. 12 → 15 reps, enroule le buste, bassin fixe. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -2358,6 +4263,16 @@
    "name": "S9 · Réalisation — Hypertrophie haut du corps",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Développé incliné haltères",
      "sets": 2,
@@ -2420,6 +4335,15 @@
      "rpe": 8,
      "rest": 60,
      "cue": "Triceps. 10 → 13 reps, coudes fixes. Corde ou barre. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Développé militaire haltères",
+     "sets": 2,
+     "reps": 10,
+     "kg": 14,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Entretien épaules."
     }
    ]
   },
@@ -2429,13 +4353,50 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Squat",
-     "sets": 4,
+     "sets": 1,
      "reps": 1,
      "kg": 92.5,
      "rpe": 8.5,
      "rest": 240,
-     "cue": "Série lourde : 1 × 1 à RPE 8.5 (92.5 % du max), puis 3 × 2 à 87.5 %. Commandes de compétition (attendre le signal en bas de la descente si tu es jugé ainsi).",
+     "cue": "Série lourde : 1 × 1 à RPE 8.5 (92.5 % du max). Commandes de compétition (attendre le signal en bas de la descente si tu es jugé ainsi).",
+     "plan": [
+      [
+       92.5,
+       1
+      ],
+      [
+       87.5,
+       2
+      ],
+      [
+       87.5,
+       2
+      ],
+      [
+       87.5,
+       2
+      ]
+     ]
+    },
+    {
+     "name": "Squat",
+     "sets": 3,
+     "reps": 2,
+     "kg": 87.5,
+     "rpe": 7.5,
+     "rest": 240,
+     "cue": "Séries de travail à 87.5 % du max (≈ 87,5 kg). Commandes de compétition (attendre le signal en bas de la descente si tu es jugé ainsi).",
      "plan": [
       [
        92.5,
@@ -2465,14 +4426,31 @@
      "cue": "Entretien."
     },
     {
-     "name": "Gainage abdominal",
+     "name": "Crunch à la poulie",
      "sets": 3,
-     "reps": 50,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Abdos. 12 → 15 reps, enroule le buste, bassin fixe. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Leg curl",
+     "sets": 2,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 7.5,
+     "rest": 75,
+     "cue": "Entretien. Charge à compléter."
+    },
+    {
+     "name": "Extensions lombaires",
+     "sets": 2,
+     "reps": 12,
      "kg": 0,
      "rpe": 7,
-     "rest": 60,
-     "cue": "Gainage ventral.",
-     "unit": "sec"
+     "rest": 75,
+     "cue": "Entretien du gainage pour le squat lourd."
     }
    ]
   },
@@ -2481,6 +4459,16 @@
    "name": "S9 · Réalisation — Streetlifting vitesse",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Muscle-up technique",
      "sets": 4,
@@ -2507,6 +4495,34 @@
      "rpe": 7,
      "rest": 150,
      "cue": "Vitesse. Charge = lest ajouté."
+    },
+    {
+     "name": "Rowing poulie basse",
+     "sets": 2,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 7.5,
+     "rest": 75,
+     "cue": "Entretien. Charge à compléter."
+    },
+    {
+     "name": "Curl marteau",
+     "sets": 2,
+     "reps": 12,
+     "kg": 12,
+     "rpe": 7.5,
+     "rest": 60,
+     "cue": "Entretien."
+    },
+    {
+     "name": "Front lever isométrique",
+     "sets": 3,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Force de dépression des omoplates et gainage, utile en traction et au muscle-up. Position la plus dure que tu tiens proprement (tuck, advanced tuck…).",
+     "unit": "sec"
     }
    ]
   },
@@ -2515,6 +4531,16 @@
    "name": "S9 · Réalisation — Squat technique & haut du corps",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Squat pause 2 s",
      "sets": 2,
@@ -2541,6 +4567,33 @@
      "rpe": 7,
      "rest": 60,
      "cue": "Charge à compléter."
+    },
+    {
+     "name": "Leg curl",
+     "sets": 2,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 7.5,
+     "rest": 75,
+     "cue": "Entretien. Charge à compléter."
+    },
+    {
+     "name": "Rotations externes poulie",
+     "sets": 2,
+     "reps": 15,
+     "kg": 0,
+     "rpe": 7,
+     "rest": 60,
+     "cue": "Coiffe des rotateurs, protège les épaules avant les tentatives lourdes. Charge à compléter."
+    },
+    {
+     "name": "Crunch à la poulie",
+     "sets": 2,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Abdos. 12 → 15 reps, enroule le buste, bassin fixe. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -2550,13 +4603,50 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Muscle-up lesté",
-     "sets": 4,
+     "sets": 1,
      "reps": 1,
      "kg": 10.0,
      "rpe": 8.5,
      "rest": 240,
-     "cue": "Série lourde : 1 × 1 à RPE 8.5 (99 % du max), puis 3 × 1 à 93 %. Charge = lest ajouté. Conditions de compétition : départ bras tendus, pas de mouvement parasite.",
+     "cue": "Série lourde : 1 × 1 à RPE 8.5 (99 % du max). Charge = lest ajouté. Conditions de compétition : départ bras tendus, pas de mouvement parasite.",
+     "plan": [
+      [
+       10.0,
+       1
+      ],
+      [
+       5.0,
+       1
+      ],
+      [
+       5.0,
+       1
+      ],
+      [
+       5.0,
+       1
+      ]
+     ]
+    },
+    {
+     "name": "Muscle-up lesté",
+     "sets": 3,
+     "reps": 1,
+     "kg": 8.75,
+     "rpe": 7.5,
+     "rest": 240,
+     "cue": "Séries de travail à 93 % du max (≈ 8,75 kg). Charge = lest ajouté. Conditions de compétition : départ bras tendus, pas de mouvement parasite.",
      "plan": [
       [
        10.0,
@@ -2578,12 +4668,39 @@
     },
     {
      "name": "Tractions lestées",
-     "sets": 4,
+     "sets": 1,
      "reps": 1,
      "kg": 46.25,
      "rpe": 8.5,
      "rest": 240,
-     "cue": "Série lourde : 1 × 1 à RPE 8.5 (96 % du max), puis 3 × 1 à 90 %. Charge = lest ajouté. Départ bras tendus immobile, menton nettement au-dessus de la barre.",
+     "cue": "Série lourde : 1 × 1 à RPE 8.5 (96 % du max). Charge = lest ajouté. Départ bras tendus immobile, menton nettement au-dessus de la barre.",
+     "plan": [
+      [
+       46.25,
+       1
+      ],
+      [
+       38.75,
+       1
+      ],
+      [
+       38.75,
+       1
+      ],
+      [
+       38.75,
+       1
+      ]
+     ]
+    },
+    {
+     "name": "Tractions lestées",
+     "sets": 3,
+     "reps": 1,
+     "kg": 42.5,
+     "rpe": 7.5,
+     "rest": 240,
+     "cue": "Séries de travail à 90 % du max (≈ 42,5 kg). Charge = lest ajouté. Départ bras tendus immobile, menton nettement au-dessus de la barre.",
      "plan": [
       [
        46.25,
@@ -2611,6 +4728,34 @@
      "rpe": 7.5,
      "rest": 90,
      "cue": "Entretien."
+    },
+    {
+     "name": "Tirage vertical",
+     "sets": 2,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 7.5,
+     "rest": 90,
+     "cue": "Entretien. Charge à compléter."
+    },
+    {
+     "name": "Face pull",
+     "sets": 2,
+     "reps": 15,
+     "kg": 0,
+     "rpe": 7,
+     "rest": 60,
+     "cue": "Santé des épaules et position scapulaire en traction. Charge à compléter."
+    },
+    {
+     "name": "Front lever isométrique",
+     "sets": 3,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Force de dépression des omoplates et gainage, utile en traction et au muscle-up. Position la plus dure que tu tiens proprement (tuck, advanced tuck…).",
+     "unit": "sec"
     }
    ]
   },
@@ -2620,13 +4765,50 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Dips lestés",
-     "sets": 4,
+     "sets": 1,
      "reps": 1,
      "kg": 55.0,
      "rpe": 8.5,
      "rest": 240,
-     "cue": "Série lourde : 1 × 1 à RPE 8.5 (96 % du max), puis 3 × 1 à 90 %. Charge = lest ajouté. Descente sous la ligne des coudes, verrouillage complet en haut.",
+     "cue": "Série lourde : 1 × 1 à RPE 8.5 (96 % du max). Charge = lest ajouté. Descente sous la ligne des coudes, verrouillage complet en haut.",
+     "plan": [
+      [
+       55.0,
+       1
+      ],
+      [
+       47.5,
+       1
+      ],
+      [
+       47.5,
+       1
+      ],
+      [
+       47.5,
+       1
+      ]
+     ]
+    },
+    {
+     "name": "Dips lestés",
+     "sets": 3,
+     "reps": 1,
+     "kg": 51.25,
+     "rpe": 7.5,
+     "rest": 240,
+     "cue": "Séries de travail à 90 % du max (≈ 51,25 kg). Charge = lest ajouté. Descente sous la ligne des coudes, verrouillage complet en haut.",
      "plan": [
       [
        55.0,
@@ -2654,6 +4836,42 @@
      "rpe": 7,
      "rest": 180,
      "cue": "Volume réduit."
+    },
+    {
+     "name": "Développé couché haltères",
+     "sets": 2,
+     "reps": 8,
+     "kg": 22,
+     "rpe": 7.5,
+     "rest": 120,
+     "cue": "Entretien pecs."
+    },
+    {
+     "name": "Extension triceps poulie",
+     "sets": 2,
+     "reps": 12,
+     "kg": 25,
+     "rpe": 7.5,
+     "rest": 60,
+     "cue": "Entretien triceps."
+    },
+    {
+     "name": "Leg extension",
+     "sets": 2,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 7.5,
+     "rest": 75,
+     "cue": "Entretien. Charge à compléter."
+    },
+    {
+     "name": "Crunch à la poulie",
+     "sets": 2,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Abdos. 12 → 15 reps, enroule le buste, bassin fixe. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -2662,6 +4880,16 @@
    "name": "S10 · Réalisation — Hypertrophie haut du corps",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Développé incliné haltères",
      "sets": 2,
@@ -2724,6 +4952,15 @@
      "rpe": 8,
      "rest": 60,
      "cue": "Triceps. 10 → 13 reps, coudes fixes. Corde ou barre. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Développé militaire haltères",
+     "sets": 2,
+     "reps": 10,
+     "kg": 14,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Entretien épaules."
     }
    ]
   },
@@ -2733,13 +4970,50 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Squat",
-     "sets": 4,
+     "sets": 1,
      "reps": 1,
      "kg": 95.0,
      "rpe": 8.5,
      "rest": 240,
-     "cue": "Série lourde : 1 × 1 à RPE 8.5 (96 % du max), puis 3 × 1 à 90 %. Commandes de compétition (attendre le signal en bas de la descente si tu es jugé ainsi).",
+     "cue": "Série lourde : 1 × 1 à RPE 8.5 (96 % du max). Commandes de compétition (attendre le signal en bas de la descente si tu es jugé ainsi).",
+     "plan": [
+      [
+       95.0,
+       1
+      ],
+      [
+       90.0,
+       1
+      ],
+      [
+       90.0,
+       1
+      ],
+      [
+       90.0,
+       1
+      ]
+     ]
+    },
+    {
+     "name": "Squat",
+     "sets": 3,
+     "reps": 1,
+     "kg": 88.75,
+     "rpe": 7.5,
+     "rest": 240,
+     "cue": "Séries de travail à 90 % du max (≈ 88,75 kg). Commandes de compétition (attendre le signal en bas de la descente si tu es jugé ainsi).",
      "plan": [
       [
        95.0,
@@ -2769,14 +5043,31 @@
      "cue": "Entretien."
     },
     {
-     "name": "Gainage abdominal",
+     "name": "Crunch à la poulie",
      "sets": 3,
-     "reps": 50,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Abdos. 12 → 15 reps, enroule le buste, bassin fixe. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
+    },
+    {
+     "name": "Leg curl",
+     "sets": 2,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 7.5,
+     "rest": 75,
+     "cue": "Entretien. Charge à compléter."
+    },
+    {
+     "name": "Extensions lombaires",
+     "sets": 2,
+     "reps": 12,
      "kg": 0,
      "rpe": 7,
-     "rest": 60,
-     "cue": "Gainage ventral.",
-     "unit": "sec"
+     "rest": 75,
+     "cue": "Entretien du gainage pour le squat lourd."
     }
    ]
   },
@@ -2785,6 +5076,16 @@
    "name": "S10 · Réalisation — Streetlifting vitesse",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Muscle-up technique",
      "sets": 4,
@@ -2811,6 +5112,34 @@
      "rpe": 7,
      "rest": 150,
      "cue": "Vitesse. Charge = lest ajouté."
+    },
+    {
+     "name": "Rowing poulie basse",
+     "sets": 2,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 7.5,
+     "rest": 75,
+     "cue": "Entretien. Charge à compléter."
+    },
+    {
+     "name": "Curl marteau",
+     "sets": 2,
+     "reps": 12,
+     "kg": 12,
+     "rpe": 7.5,
+     "rest": 60,
+     "cue": "Entretien."
+    },
+    {
+     "name": "Front lever isométrique",
+     "sets": 3,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Force de dépression des omoplates et gainage, utile en traction et au muscle-up. Position la plus dure que tu tiens proprement (tuck, advanced tuck…).",
+     "unit": "sec"
     }
    ]
   },
@@ -2819,6 +5148,16 @@
    "name": "S10 · Réalisation — Squat technique & haut du corps",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Squat pause 2 s",
      "sets": 2,
@@ -2845,6 +5184,33 @@
      "rpe": 7,
      "rest": 60,
      "cue": "Charge à compléter."
+    },
+    {
+     "name": "Leg curl",
+     "sets": 2,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 7.5,
+     "rest": 75,
+     "cue": "Entretien. Charge à compléter."
+    },
+    {
+     "name": "Rotations externes poulie",
+     "sets": 2,
+     "reps": 15,
+     "kg": 0,
+     "rpe": 7,
+     "rest": 60,
+     "cue": "Coiffe des rotateurs, protège les épaules avant les tentatives lourdes. Charge à compléter."
+    },
+    {
+     "name": "Crunch à la poulie",
+     "sets": 2,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Abdos. 12 → 15 reps, enroule le buste, bassin fixe. Charge à compléter. Double progression : quand tu fais le haut de la fourchette sur toutes les séries, ajoute de la charge."
     }
    ]
   },
@@ -2854,13 +5220,23 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Muscle-up lesté",
      "sets": 3,
      "reps": 1,
      "kg": 7.5,
      "rpe": 7,
      "rest": 180,
-     "cue": "Échauffement 10-15 min + montée progressive. Singles à la charge de ton 1er essai. Rapides et propres. Charge = lest ajouté."
+     "cue": "Montée progressive. Singles à la charge de ton 1er essai. Rapides et propres. Charge = lest ajouté."
     },
     {
      "name": "Tractions lestées",
@@ -2888,13 +5264,23 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Dips lestés",
      "sets": 3,
      "reps": 1,
      "kg": 53.75,
      "rpe": 7,
      "rest": 210,
-     "cue": "Échauffement 10-15 min + montée progressive. Singles à la charge de ton 1er essai. Charge = lest ajouté."
+     "cue": "Montée progressive. Singles à la charge de ton 1er essai. Charge = lest ajouté."
     },
     {
      "name": "Squat",
@@ -2921,6 +5307,16 @@
    "name": "S11 · Affûtage — Activation légère",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Muscle-up technique",
      "sets": 3,
@@ -2965,6 +5361,16 @@
    "done": false,
    "exercises": [
     {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
+    {
      "name": "Muscle-up technique",
      "sets": 3,
      "reps": 1,
@@ -2998,6 +5404,16 @@
    "name": "S12 · Compétition — Activation bas du corps",
    "done": false,
    "exercises": [
+    {
+     "name": "Échauffement",
+     "sets": 1,
+     "reps": 10,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "5 min cardio léger + mobilité épaules, poignets, hanches. La montée en charge se fait ensuite sur le 1er exercice.",
+     "unit": "min"
+    },
     {
      "name": "Squat",
      "sets": 3,
