@@ -362,13 +362,35 @@ function tgts(){return (D.coach&&Array.isArray(D.coach.targets))?D.coach.targets
 function modeAny(n){var m=exMode(n);if(m)return m;var k=null;D.sessions.forEach(function(s){s.exercises.forEach(function(e){if(e.name!==n||isTime(e))return;if(e.kg>0)k='kg';else if(!k)k=e.unit==='sec'?'sec':'reps'})});return k||'reps'}
 function bestOf(n){var md=modeAny(n),b=null;D.sessions.forEach(function(s){if(!s.done)return;s.exercises.forEach(function(e,i){if(e.name!==n)return;var x=metric(s.log[i],md);if(x&&(!b||x.v>b.v||(x.v===b.v&&(x.r||0)>(b.r||0))))b=x})});return {m:md,b:b}}
 function exNames(){var o=[];D.sessions.forEach(function(s){s.exercises.forEach(function(e){if(!isTime(e)&&o.indexOf(e.name)<0)o.push(e.name)})});return o.sort(function(a,b){return a.localeCompare(b,'fr')})}
+function tgtKey(n){return String(n||'').toLowerCase().replace(/\s*:?\s*(s[ée]rie|test)\s*max.*$/,'').replace(/\s+/g,' ').trim()}
+function tgtPts(t){var k=tgtKey(t.n),md=modeAny(t.n),by={};D.sessions.forEach(function(s){if(!s.done)return;s.exercises.forEach(function(e,i){if(isTime(e)||tgtKey(e.name)!==k)return;var x=metric(s.log[i],md);if(x&&(by[s.date]==null||x.v>by[s.date]))by[s.date]=x.v})});return {m:md,P:Object.keys(by).sort().map(function(d){return {d:d,v:by[d]}})}}
+function tgtStart(t,P){if(t.s!=null&&t.s!==''&&!isNaN(+t.s))return {d:t.sd||t.c||(P[0]?P[0].d:TODAY),v:+t.s};return P[0]||null}
+function tgtChart(t,i,P,st,mini){var W=320,H=mini?54:138,pl=mini?4:10,pr=mini?4:10,pt=mini?6:18,pb=mini?6:20;
+ var pts=P.slice();if(st&&(!pts.length||st.d<pts[0].d||(t.s!=null&&t.s!=='')))pts=[st].concat(pts.filter(function(p){return p.d>st.d}));
+ if(!pts.length)return '';var d0=pts[0].d,d1=pts[pts.length-1].d;if(t.d&&t.d>d1&&!mini)d1=t.d;if(d1<=d0)d1=add(d0,7);var span=diff(d0,d1);
+ var vs=pts.map(function(p){return p.v}).concat([t.v]);var mn=Math.min.apply(null,vs),mx=Math.max.apply(null,vs);var pad=Math.max(1,(mx-mn)*.12);mn=Math.max(0,mn-pad);mx+=pad;
+ var X=function(d){return pl+diff(d0,d)/span*(W-pl-pr)},Y=function(v){return H-pb-(v-mn)/(mx-mn)*(H-pt-pb)};
+ var xy=pts.map(function(p){return [X(p.d),Y(p.v)]});var path=xy.map(function(q){return q[0].toFixed(1)+','+q[1].toFixed(1)}).join(' ');var g='tg'+i+(mini?'m':'');
+ var s='<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;height:auto;display:block" role="img" aria-label="Courbe de progression '+esc(t.n)+'"><defs><linearGradient id="'+g+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D4AF6A" stop-opacity=".38"/><stop offset="1" stop-color="#D4AF6A" stop-opacity="0"/></linearGradient></defs>';
+ s+='<line x1="0" x2="'+W+'" y1="'+Y(t.v).toFixed(1)+'" y2="'+Y(t.v).toFixed(1)+'" stroke="#2ECC8F" stroke-opacity=".75" stroke-dasharray="5 5" stroke-width="1.5"/>';
+ if(!mini)s+='<text x="'+(W-pr)+'" y="'+(Y(t.v)-6).toFixed(1)+'" fill="#2ECC8F" font-size="11" font-weight="700" text-anchor="end">🎯 '+fmt(t.v)+'</text>';
+ if(t.d&&st&&!mini)s+='<line x1="'+X(st.d).toFixed(1)+'" y1="'+Y(st.v).toFixed(1)+'" x2="'+X(t.d).toFixed(1)+'" y2="'+Y(t.v).toFixed(1)+'" stroke="#fff" stroke-opacity=".35" stroke-dasharray="2 4" stroke-width="1.5"/>';
+ if(xy.length>1)s+='<polygon points="'+xy[0][0].toFixed(1)+','+(H-pb)+' '+path+' '+xy[xy.length-1][0].toFixed(1)+','+(H-pb)+'" fill="url(#'+g+')"/><polyline points="'+path+'" fill="none" stroke="#D4AF6A" stroke-width="'+(mini?2.5:3)+'" stroke-linejoin="round" stroke-linecap="round"/>';
+ s+=xy.map(function(q,j){return '<circle cx="'+q[0].toFixed(1)+'" cy="'+q[1].toFixed(1)+'" r="'+(mini?(j===xy.length-1?3.5:0):(j===xy.length-1?5.5:3.5))+'" fill="#D4AF6A" stroke="#121C3D" stroke-width="2"/>'}).join('');
+ if(!mini)s+='<text x="'+pl+'" y="'+(H-5)+'" fill="#9AA3B5" font-size="10">'+tgtDs(d0)+'</text><text x="'+(W-pr)+'" y="'+(H-5)+'" fill="#9AA3B5" font-size="10" text-anchor="end">'+(t.d?'🎯 ':'')+tgtDs(d1)+'</text>';
+ return s+'</svg>'}
+function tgtDs(s){var d=dd(s);return d.getDate()+' '+MOIS[d.getMonth()].slice(0,3)+'.'}
+function tgtStatus(t,P,st){if(!t.d||!st||!P.length)return '';var last=P[P.length-1];if(last.d<=st.d)return '';var tot=diff(st.d,t.d);if(tot<=0)return '';var fr=Math.min(1,diff(st.d,last.d)/tot);var exp=st.v+(t.v-st.v)*fr;var dv=last.v-exp;var tol=Math.max(.5,Math.abs(t.v-st.v)*.05);
+ return dv>=tol?'<span style="color:var(--ok)">En avance sur la trajectoire</span>':dv>-tol?'<span style="color:var(--gold)">Dans les temps</span>':'<span style="color:var(--warn)">Un peu en retard sur la trajectoire</span>'}
 function tgtCard(edit,compact){var T=tgts();if(!T.length&&!edit)return '';
- var h='<section class="card" style="gap:4px;border-color:rgba(212,175,106,.4)"><div class="between"><h3>🎯 Objectifs chiffrés</h3>'+(compact?'<button class="link xs" data-a="go" data-v="progress">Détail ›</button>':'')+'</div>';
- if(!T.length)h+='<span class="xs muted lh">Fixe une cible chiffrée (ex. 20 tractions strictes d’ici fin janvier) : la jauge se remplit à chaque record.</span>';
- T.forEach(function(t,i){var o=bestOf(t.n);var cur=o.b?o.b.v:0;var pct=Math.max(0,Math.min(100,Math.round(cur/t.v*100)));var ok=cur>=t.v;var u=mUnit(o.m);var left=t.d?diff(TODAY,t.d):null;
+ var h='<section class="card" style="gap:4px;border-color:rgba(212,175,106,.4)"><div class="between"><h3>📈 Courbe de progression</h3>'+(compact?'<button class="link xs" data-a="go" data-v="progress">Détail ›</button>':'')+'</div>';
+ if(!T.length)h+='<span class="xs muted lh">Fixe une cible chiffrée (ex. 20 tractions d’ici fin janvier) avec le niveau de départ : la courbe monte à chaque série notée, avec la trajectoire jusqu’à l’objectif.</span>';
+ T.forEach(function(t,i){var tp=tgtPts(t),P=tp.P,st=tgtStart(t,P);var o={m:tp.m};var cur=P.length?Math.max.apply(null,P.map(function(p){return p.v})):(st?st.v:0);var pct=Math.max(0,Math.min(100,Math.round(cur/t.v*100)));var ok=cur>=t.v;var u=mUnit(o.m);var left=t.d?diff(TODAY,t.d):null;
   h+='<div class="stack" style="gap:6px;padding:10px 0;border-top:1px solid var(--line)"><div class="between" style="align-items:baseline;gap:8px"><span class="small b">'+esc(t.n)+'</span><span class="small"><b style="color:'+(ok?'var(--ok)':'var(--gold)')+'">'+fmt(cur)+'</b><span class="muted"> / '+fmt(t.v)+' '+u+'</span>'+(edit&&!compact?' <button class="link xs" data-a="tgtDel" data-v="'+i+'" aria-label="Supprimer l’objectif" style="color:var(--dim);margin-left:6px">✕</button>':'')+'</span></div>'
    +'<div class="bar"><div style="width:'+pct+'%;background:'+(ok?'var(--ok)':'linear-gradient(90deg,#D4AF6A,#F1D9A6)')+'"></div></div>'
-   +'<span class="xs muted">'+(ok?'✅ Objectif atteint !':pct+' % · encore '+fmt(Math.round((t.v-cur)*100)/100)+' '+u)+(left!=null&&!ok?(left>=0?' · J-'+left+' ('+dShort(t.d)+')':' · échéance passée'):'')+'</span></div>'});
+   +'<span class="xs muted">'+(ok?'✅ Objectif atteint !':pct+' % · encore '+fmt(Math.round((t.v-cur)*100)/100)+' '+u)+(left!=null&&!ok?(left>=0?' · J-'+left+' ('+dShort(t.d)+')':' · échéance passée'):'')+'</span>'
+   +(compact?tgtChart(t,i,P,st,true):(P.length||st?'<div style="background:rgba(5,10,30,.3);border-radius:14px;padding:8px 6px 4px;margin-top:4px">'+tgtChart(t,i,P,st,false)+'</div><div class="between xs" style="gap:8px"><span class="muted">'+(st?'Départ '+fmt(st.v)+' → '+fmt(P.length?P[P.length-1].v:st.v)+' '+u+(P.length&&P[P.length-1].v-st.v?' <b style="color:var(--ok)">('+(P[P.length-1].v-st.v>0?'+':'')+fmt(P[P.length-1].v-st.v)+')</b>':''):'')+'</span><span class="b">'+tgtStatus(t,P,st)+'</span></div>':'<span class="xs dim">La courbe démarre dès sa première série notée.</span>'))
+   +'</div>'});
  if(edit&&!compact)h+='<button class="btn ghost sm" data-a="sheet" data-v="tgt" style="width:100%;margin-top:6px">+ Ajouter un objectif</button>';
  return h+'</section>'}
 
@@ -668,7 +690,7 @@ function sheet(){var S=U.sheet;if(!S)return '';var h='';
  else if(S.t==='tgt'){var nm=exNames();
   h+='<h2>Nouvel objectif chiffré</h2><span class="small muted lh">La jauge se remplit avec le meilleur résultat : max de répétitions au poids du corps, charge max (kg) pour les exercices lestés, secondes pour le gainage.</span>';
   h+='<label class="field">Exercice'+(nm.length?'<select id="tgN">'+nm.map(function(n){return '<option>'+esc(n)+'</option>'}).join('')+'</select>':'<input id="tgN" placeholder="ex. Tractions strictes">')+'</label>';
-  h+='<label class="field">Valeur visée<input id="tgV" inputmode="decimal" placeholder="ex. 20"></label><label class="field">Pour le (facultatif)<input type="date" id="tgD"></label><button class="btn" data-a="tgtAdd">Enregistrer l’objectif</button>';
+  h+='<div class="btns"><label class="field">Départ (facultatif)<input id="tgS" inputmode="decimal" placeholder="ex. 12"></label><label class="field">Valeur visée<input id="tgV" inputmode="decimal" placeholder="ex. 20"></label></div><label class="field">Pour le (facultatif)<input type="date" id="tgD"></label><span class="xs dim lh">Sans départ, la courbe part de la première série notée. Les séries max et les tests max du même exercice comptent ensemble.</span><button class="btn" data-a="tgtAdd">Enregistrer l’objectif</button>';
  }
  else if(S.t==='import'){
   h+='<h2>Charger un programme</h2><span class="small muted lh">Colle le code envoyé par '+esc(coachName())+' (il commence par <b>MFC1:</b>) : toutes les séances du programme s’ajoutent automatiquement à ton planning.</span><textarea id="impTxt" rows="3" class="inp" placeholder="MFC1:…" aria-label="Code du programme">'+esc(U.p.code||'')+'</textarea>';
@@ -1159,7 +1181,7 @@ var A={
  guideOff:function(){D.settings.guideOff=TODAY;save();render(true)},
  pendOk:function(){D.settings.pendSeen=pendKey();save();go('home')},
  reviewed:function(){D.settings.reviewAt=TODAY;save()},
- tgtAdd:function(){var n=(($('#tgN')||{}).value||'').trim();var v=num(($('#tgV')||{}).value||'');var dt=($('#tgD')||{}).value||null;if(!n){toast('Choisis un exercice');return}if(!(v>0)){toast('Indique une valeur visée');return}var c=Object.assign({},D.coach);c.targets=tgts().concat([{n:n,v:v,d:dt}]);c.u=Date.now();D.coach=c;U.sheet=null;save();toast('Objectif enregistré 🎯');render(true)},
+ tgtAdd:function(){var n=(($('#tgN')||{}).value||'').trim();var v=num(($('#tgV')||{}).value||'');var dt=($('#tgD')||{}).value||null;if(!n){toast('Choisis un exercice');return}if(!(v>0)){toast('Indique une valeur visée');return}var c=Object.assign({},D.coach);var sv=num(($('#tgS')||{}).value||'');var nt={n:n,v:v,d:dt,c:TODAY};if(sv>0||(($('#tgS')||{}).value||'').trim()==='0')nt.s=sv||0;c.targets=tgts().concat([nt]);c.u=Date.now();D.coach=c;U.sheet=null;save();toast('Objectif enregistré 🎯');render(true)},
  tgtDel:function(d){var c=Object.assign({},D.coach);c.targets=tgts().filter(function(x,i){return i!==+d.v});c.u=Date.now();D.coach=c;save();render(true)},
  story:function(d){var o=storyOf(d.v);if(!o){toast('Rien à partager pour l’instant');return}storyShare(o)},
  pushOff:function(){pushDisable()},
