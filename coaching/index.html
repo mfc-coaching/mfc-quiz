@@ -599,16 +599,21 @@ function storyDraw(o){return storyPrep(o).then(function(R){R.frame(99);return ne
 /* Vidéo : l'animation est filmée en temps réel (≈ 6,5 s) */
 function storyVideoType(){if(typeof MediaRecorder==='undefined'||!HTMLCanvasElement.prototype.captureStream)return null;var L=['video/mp4;codecs=avc1','video/mp4','video/webm;codecs=vp9','video/webm'];for(var i=0;i<L.length;i++){try{if(MediaRecorder.isTypeSupported(L[i]))return L[i]}catch(e){}}return null}
 function storyVideo(o,onProg){var type=storyVideoType();if(!type)return Promise.reject(new Error('video'));
- return storyPrep(o).then(function(R){return new Promise(function(ok,ko){var DUR=6.5,st=R.c.captureStream(30),rec,ch=[];R.frame(0);
-  try{rec=new MediaRecorder(st,{mimeType:type,videoBitsPerSecond:8000000})}catch(e){ko(e);return}
-  rec.ondataavailable=function(e){if(e.data&&e.data.size)ch.push(e.data)};rec.onstop=function(){st.getTracks().forEach(function(t){t.stop()});ok(new Blob(ch,{type:type.split(';')[0]}))};rec.onerror=function(e){ko(e)};
-  rec.start(250);var t0=performance.now();(function loop(){var T=(performance.now()-t0)/1000;R.frame(Math.min(T,DUR));if(onProg)onProg(Math.min(1,T/DUR));if(T<DUR)requestAnimationFrame(loop);else setTimeout(function(){rec.stop()},120)})()})})}
+ return storyPrep(o).then(function(R){var cv=R.c;cv.style.cssText='position:fixed;left:0;top:0;width:4px;height:7px;opacity:.01;pointer-events:none;z-index:-1';document.body.appendChild(cv);
+  var rec=new Promise(function(ok,ko){var DUR=6.5,st=cv.captureStream(30),tr=st.getVideoTracks()[0],mr,ch=[],done=false;R.frame(0);
+   try{mr=new MediaRecorder(st,{mimeType:type,videoBitsPerSecond:8000000})}catch(e){try{mr=new MediaRecorder(st)}catch(e2){ko(e2);return}}
+   mr.ondataavailable=function(e){if(e.data&&e.data.size)ch.push(e.data)};
+   mr.onstop=function(){done=true;st.getTracks().forEach(function(t){t.stop()});var b=new Blob(ch,{type:(mr.mimeType||type).split(';')[0]});b.size>30000?ok(b):ko(new Error('vide'))};mr.onerror=function(e){ko(e)};
+   mr.start(250);var t0=performance.now();(function loop(){if(done)return;var T=(performance.now()-t0)/1000;R.frame(Math.min(T,DUR));try{if(tr&&tr.requestFrame)tr.requestFrame()}catch(e){}if(onProg)onProg(Math.min(1,T/DUR));if(T<DUR)requestAnimationFrame(loop);else setTimeout(function(){try{mr.stop()}catch(e){ko(e)}},150)})()});
+  var lim=new Promise(function(ok,ko){setTimeout(function(){ko(new Error('temps'))},15000)});
+  var end=function(){if(cv.parentNode)cv.parentNode.removeChild(cv)};
+  return Promise.race([rec,lim]).then(function(b){end();return b},function(e){end();throw e})})}
 var STORY_URL='https://mathisfelicite.fr',ST={};
 function storyCopy(){ST.cp=false;try{if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(STORY_URL).then(function(){ST.cp=true}).catch(function(){})}catch(e){}}
 function storyOpen(o){if(ST.url)try{URL.revokeObjectURL(ST.url)}catch(e){}ST={o:o};storyCopy();U.sheet={t:'story',st:'gen'};render(true);
  var img=function(){return storyDraw(o).then(function(b){return {b:b,k:'image'}})};
  var go=storyVideoType()?storyVideo(o,function(p){var b=document.getElementById('stBar');if(b)b.style.width=Math.round(p*100)+'%'}).then(function(b){return b&&b.size?{b:b,k:'video'}:img()}).catch(img):img();
- go.then(function(r){if(!U.sheet||U.sheet.t!=='story')return;if(!r.b){U.sheet=null;render(true);toast('Story impossible à créer');return}ST.blob=r.b;ST.kind=r.k;ST.url=URL.createObjectURL(r.b);U.sheet.st='ready';render(true)}).catch(function(){U.sheet=null;render(true);toast('Story impossible à créer')})}
+ go.then(function(r){if(!U.sheet||U.sheet.t!=='story')return;if(!r.b){U.sheet=null;render(true);toast('Story impossible à créer');return}ST.blob=r.b;ST.kind=r.k;ST.url=URL.createObjectURL(r.b);U.sheet.st='ready';render(true)}).catch(function(e){U.sheet=null;render(true);toast('Story impossible à créer'+(e&&e.message?' ('+e.message+')':''))})}
 function storySend(b,k){if(!b){toast('Story impossible à créer');return}var ext=k==='video'?(/mp4/.test(b.type)?'mp4':'webm'):'png',f;try{f=new File([b],'mfc-story.'+ext,{type:b.type||(k==='video'?'video/mp4':'image/png')})}catch(e){f=null}
  var tip=function(){toast(ST.cp?'Lien copié : ajoute le sticker « Lien » et colle-le 🔗':'Ajoute le sticker « Lien » avec mathisfelicite.fr 🔗')};
  if(f&&navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f]}).then(tip).catch(function(){});return}
@@ -1736,7 +1741,7 @@ var A={
  reviewed:function(){D.settings.reviewAt=TODAY;save()},
  tgtAdd:function(){var n=(($('#tgN')||{}).value||'').trim();var v=num(($('#tgV')||{}).value||'');var dt=($('#tgD')||{}).value||null;if(!n){toast('Choisis un exercice');return}if(!(v>0)){toast('Indique une valeur visée');return}var c=Object.assign({},D.coach);var sv=num(($('#tgS')||{}).value||'');var nt={n:n,v:v,d:dt,c:TODAY};if(sv>0||(($('#tgS')||{}).value||'').trim()==='0')nt.s=sv||0;c.targets=tgts().concat([nt]);c.u=Date.now();D.coach=c;U.sheet=null;save();toast('Objectif enregistré 🎯');render(true)},
  tgtDel:function(d){var c=Object.assign({},D.coach);c.targets=tgts().filter(function(x,i){return i!==+d.v});c.u=Date.now();D.coach=c;save();render(true)},
- story:function(d){var o=storyOf(d.v);if(!o){toast('Rien à partager pour l’instant');return}storyOpen(o)},
+ story:function(d){var o;try{o=storyOf(d.v)}catch(e){toast('Story : '+(e&&e.message||'erreur'));return}if(!o){toast('Rien à partager pour l’instant');return}storyOpen(o)},
  storyGo:function(){storySend(ST.blob,ST.kind)},
  storyImg:function(){storyDraw(ST.o).then(function(b){storySend(b,'image')})},
  pushOff:function(){pushDisable()},
