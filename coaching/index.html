@@ -959,7 +959,7 @@ function progRefresh(force){var P=D.program;if(!P||!P.code||!P.h||(U&&U.ctx)||!n
   importObj(o,{pc:P.code,h:h,shift:D.program.shift||0,from:TODAY});D.program.h=h;if(o&&o.program)D.program.name=PROG_NAMES[P.code]||String(o.program);save();toast('Programme mis à jour par '+coachName()+' ✅');render(true)}).catch(function(){})}
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')progRefresh()});
 setTimeout(function(){progRefresh(true)},1500);
-var PROG_NAMES={'road-to-350':'Road to 350 kg','nathan-b2':'Prépa concours armée — 30/11 au 31/01','elsa-test':'Programme test MFC'};
+var PROG_NAMES={'road-to-350':'Road to 350 kg','nathan-b2':'Prépa concours armée — 30/11 au 31/01','elsa-test':'Programme test MFC','gilles-renfo':'Renfo trail — Gilles'};
 
 /* ---------- Minuteur de repos ---------- */
 var RT=null,ET=null,AC=null,WL=null;
