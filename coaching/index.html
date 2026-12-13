@@ -531,7 +531,7 @@ function storyPrep(o){var F='Inter, "Helvetica Neue", Arial, sans-serif',S='Sora
   rr(W/2-bw/2,y+2+dy,bw,64,32);x.fillStyle=duo(W/2-bw/2,0,W/2+bw/2,0,rgba(A,.32),rgba(B,.32));x.fill();x.strokeStyle=duo(W/2-bw/2,0,W/2+bw/2,0);x.lineWidth=2;x.stroke();
   x.font='700 26px '+F;sp('6px');x.fillStyle='#FFFFFF';x.fillText(bt,W/2+3,y+43+dy);sp('0px');y+=66;
   dy=show(T,.2,.65);
-  if(o.title){var tf=fit(o.title,'700 #px '+S,88,60,W-140);var tl=[o.title];if(x.measureText(o.title).width>W-140){tl=wrapTxt(x,o.title,W-140).slice(0,2)}
+  if(o.title){var tf=fit(o.title,'700 #px '+S,84,60,W-240);var tl=[o.title];if(x.measureText(o.title).width>W-240){tl=wrapTxt(x,o.title,W-240).slice(0,2)}
    y+=40;tl.forEach(function(l){y+=tf*.86;x.fillStyle=WHITE;x.fillText(l,W/2,y+dy);y+=tf*.2});y-=tf*.2}
   if(o.sub){y+=64;x.fillStyle=MUT;x.font='500 32px '+F;x.fillText(o.sub,W/2,y+dy)}
   /* anneau */
@@ -563,7 +563,7 @@ function storyPrep(o){var F='Inter, "Helvetica Neue", Arial, sans-serif',S='Sora
    y+=gh}
   /* carte exercices */
   var L=(o.list||[]).slice(0,nRows);
-  if(L.length){var t0=CV?2.2:1.4;dy=show(T,t0,t0+.4);y+=40;var cx=60,cw=W-120,rh=76,ch=20+L.length*rh+12;glass(cx,y+dy,cw,ch,36);var yy=y+20+dy;
+  if(L.length){var t0=CV?2.4:1.4;dy=show(T,t0,t0+.4);y+=40;var cx=60,cw=W-120,rh=76,ch=20+L.length*rh+12;glass(cx,y+dy,cw,ch,36);var yy=y+20+dy;
    L.forEach(function(e,i){var ty=yy+rh/2,col=i%2?B:A,ka=ease(seg(T,t0+.15+i*.12,t0+.5+i*.12));x.globalAlpha=ka;var ox=(1-ka)*40;
     if(i){x.fillStyle='rgba(255,255,255,.07)';x.fillRect(cx+94,yy,cw-134,2)}
     rr(cx+36+ox,ty-24,40,48,14);x.fillStyle=rgba(col,.22);x.fill();x.fillStyle=col;x.font='700 26px '+S;x.fillText(String(i+1),cx+56+ox,ty+9);
@@ -583,7 +583,7 @@ function storyPrep(o){var F='Inter, "Helvetica Neue", Arial, sans-serif',S='Sora
   else if(o.note){dy=show(T,2.4,2.8);y+=62;x.font='italic 400 34px '+F;x.fillStyle='#D9DEE6';var NL=wrapTxt(x,'« '+o.note+' »',W-200);if(NL.length>2){NL=NL.slice(0,2);NL[1]=NL[1].replace(/\s*\S*$/,'')+'… »'}NL.forEach(function(l,i){x.fillText(l,W/2,y+dy);y+=i<NL.length-1?48:0});y+=16}
   x.globalAlpha=1;return y}
  /* pied : appel à l'action (avec une lueur qui pulse) */
- function foot(T){x=M;x.globalAlpha=1;x.textAlign='center';var fy=1562;capT(STORY_CTA_SUB,W/2,fy,MUT,19);fy+=26;
+ function foot(T){x=M;x.globalAlpha=1;x.textAlign='center';var fy=1588;
   x.font='700 34px '+F;var ct=STORY_CTA,cwid=Math.min(W-100,x.measureText(ct).width+120);var pu=T>3.2&&T<90?(1+Math.sin((T-3.2)*4))/2:0;
   x.save();x.shadowColor=rgba(A,.6+.3*pu);x.shadowBlur=50+40*pu;rr(W/2-cwid/2,fy,cwid,88,44);x.fillStyle=duo(W/2-cwid/2,0,W/2+cwid/2,0);x.fill();x.restore();
   x.fillStyle='#FFFFFF';fit(ct,'700 #px '+F,34,24,cwid-60);x.fillText(ct,W/2,fy+57);fy+=138;
@@ -593,19 +593,19 @@ function storyPrep(o){var F='Inter, "Helvetica Neue", Arial, sans-serif',S='Sora
  if(h>AV&&o.note&&!o.coach){o.note=null;h=body(n,99)}
  while(h>AV&&n>0){n--;h=body(n,99)}
  var off=TOP+Math.max(0,(AV-h)/2);
- function frame(T){M.globalAlpha=1;M.drawImage(bgc,0,0);body(n,T);M.drawImage(c2,0,off);foot(T)}
+ function frame(T){M.globalAlpha=1;M.drawImage(bgc,0,0);body(n,T/1.8);M.drawImage(c2,0,off);foot(T/1.8)}
  return {c:c,frame:frame}})}
 function storyDraw(o){return storyPrep(o).then(function(R){R.frame(99);return new Promise(function(ok){R.c.toBlob(function(b){ok(b)},'image/png')})})}
 /* Vidéo : l'animation est filmée en temps réel (≈ 6,5 s) */
 function storyVideoType(){if(typeof MediaRecorder==='undefined'||!HTMLCanvasElement.prototype.captureStream)return null;var L=['video/mp4;codecs=avc1','video/mp4','video/webm;codecs=vp9','video/webm'];for(var i=0;i<L.length;i++){try{if(MediaRecorder.isTypeSupported(L[i]))return L[i]}catch(e){}}return null}
 function storyVideo(o,onProg){var type=storyVideoType();if(!type)return Promise.reject(new Error('video'));
- return storyPrep(o).then(function(R){var cv=R.c;cv.style.cssText='position:fixed;left:0;top:0;width:4px;height:7px;opacity:.01;pointer-events:none;z-index:-1';document.body.appendChild(cv);
-  var rec=new Promise(function(ok,ko){var DUR=6.5,st=cv.captureStream(30),tr=st.getVideoTracks()[0],mr,ch=[],done=false;R.frame(0);
-   try{mr=new MediaRecorder(st,{mimeType:type,videoBitsPerSecond:8000000})}catch(e){try{mr=new MediaRecorder(st)}catch(e2){ko(e2);return}}
+ return storyPrep(o).then(function(R){var cv=R.c;cv.style.cssText='position:fixed;left:0;top:0;opacity:.01;pointer-events:none;z-index:-1';document.body.appendChild(cv);
+  var rec=new Promise(function(ok,ko){var DUR=10,st=cv.captureStream(30),tr=st.getVideoTracks()[0],mr,ch=[],done=false;R.frame(0);
+   try{mr=new MediaRecorder(st,{mimeType:type,videoBitsPerSecond:20000000})}catch(e){try{mr=new MediaRecorder(st)}catch(e2){ko(e2);return}}
    mr.ondataavailable=function(e){if(e.data&&e.data.size)ch.push(e.data)};
    mr.onstop=function(){done=true;st.getTracks().forEach(function(t){t.stop()});var b=new Blob(ch,{type:(mr.mimeType||type).split(';')[0]});b.size>30000?ok(b):ko(new Error('vide'))};mr.onerror=function(e){ko(e)};
    mr.start(250);var t0=performance.now();(function loop(){if(done)return;var T=(performance.now()-t0)/1000;R.frame(Math.min(T,DUR));try{if(tr&&tr.requestFrame)tr.requestFrame()}catch(e){}if(onProg)onProg(Math.min(1,T/DUR));if(T<DUR)requestAnimationFrame(loop);else setTimeout(function(){try{mr.stop()}catch(e){ko(e)}},150)})()});
-  var lim=new Promise(function(ok,ko){setTimeout(function(){ko(new Error('temps'))},15000)});
+  var lim=new Promise(function(ok,ko){setTimeout(function(){ko(new Error('temps'))},22000)});
   var end=function(){if(cv.parentNode)cv.parentNode.removeChild(cv)};
   return Promise.race([rec,lim]).then(function(b){end();return b},function(e){end();throw e})})}
 var STORY_URL='https://mathisfelicite.fr',ST={};
@@ -638,14 +638,14 @@ function storyOf(kind){var who=(D.profile&&D.profile.name)||'';
    if(d>0){v='+'+fmt(Math.round(d*100)/100)+u;up=true;var sc=kg?d:d/4;if(!best||sc>best.sc)best={sc:sc,n:e.name.split(' · ')[0],P:P,d:v}}
    else v=L.length+' × '+(kg?b.reps:m.reps);
    li.push({i:i,n:e.name,v:v,up:up,s:L.length+' série'+(L.length>1?'s':''),pr:!!prN[e.name]});prN[e.name]=0});
-  li=li.filter(function(e){return e.pr||e.up}).concat(li.filter(function(e){return !e.pr&&!e.up})).slice(0,5).sort(function(a,b){return a.i-b.i});
+  li=li.filter(function(e){return e.pr||e.up}).concat(li.filter(function(e){return !e.pr&&!e.up})).slice(0,3).sort(function(a,b){return a.i-b.i});
   var curve=null;if(best){var w0=best.P.w[0],w1=best.P.w[best.P.w.length-1];curve={n:best.n,pts:best.P,d:best.d,from:w0?'SEMAINE '+w0:null,to:w1&&w1!==w0?'SEMAINE '+w1:null}}
   else{var VP=hist.filter(function(x){return title(x).t===t.t}).map(volume).filter(function(v){return v>0});if(VP.length>1&&VP[VP.length-1]>VP[0])curve={n:'Volume '+t.t,pts:VP,d:'+'+Math.round((VP[VP.length-1]-VP[0])/VP[0]*100)+' %'}}
   var big=vol>0?{v:Math.round(vol).toLocaleString('fr-FR'),l:'kg soulevés'}:{v:String(reps),l:'répétitions'};
   var ch=[['⏱',s.dur?hms(s.dur):'—'],['🔥',nOk+' série'+(nOk>1?'s':'')]];ch.push(pr.length?['🏆',pr.length+' record'+(pr.length>1?'s':'')]:s.feel?['💪',FEEL[s.feel-1][1]]:null);
   var bar=null;if(D.program&&s.pc&&s.pc===D.program.code){var tw=0;progSess().forEach(function(x){var w=title(x).w;if(w>tw)tw=w});if(t.w&&tw)bar={l:'SEMAINE '+t.w+' / '+tw+'  ·  '+String(D.program.name||'').toUpperCase(),p:t.w/tw}}
   var cli=D.profile&&D.profile.mode==='client'&&who;
-  return {kind:'sess',col:CATS[catKey(s)].c,kicker:'✓ SÉANCE TERMINÉE',title:t.t,sub:cli?'Séance de '+who+' · coaching Mathis Félicité':dLong(s.date),bar:bar,curve:curve,big:big,ring:plan?nOk/plan:1,chips:ch.filter(Boolean),list:li,coach:(s.cc||'').trim()||null,note:(s.comment||'').trim()||null,who:who}}
+  return {kind:'sess',col:CATS[catKey(s)].c,kicker:'✓ SÉANCE TERMINÉE',title:t.t,sub:cli?'Séance de '+who+' · coaching Mathis Félicité':dLong(s.date),bar:bar,curve:curve,big:big,ring:plan?nOk/plan:1,chips:[],list:li,coach:(s.cc||'').trim()||null,note:(s.comment||'').trim()||null,who:who}}
  if(kind==='prog'){var P=progStats();return {kind:'sess',col:'#A77BFF',kicker:'PROGRAMME TERMINÉ',title:D.program?D.program.name:'Programme',sub:who,big:{v:P.reg+' %',l:'RÉGULARITÉ'},ring:P.reg/100,tiles:[['Séances',P.done+'/'+P.total,'📅'],['Records',String(P.pr),'🏆'],P.km?['Km courus',fmt(P.km),'🏃']:['Volume',Math.round(P.vol/1000).toLocaleString('fr-FR')+' t','🏋️']],who:who}}
  if(kind==='pr'){var o=bestOf(U.sel);if(!o.b)return null;var f=null;sorted().forEach(function(x){if(f||!x.done)return;x.exercises.forEach(function(e,i){if(!f&&e.name===U.sel){var m=metric(x.log[i],o.m);if(m)f=m}})});var dv=f&&o.b.v>f.v?'+'+fmt(Math.round((o.b.v-f.v)*100)/100)+' '+mUnit(o.m):null;var cl=D.profile&&D.profile.mode==='client'&&who;return {kind:'pr',col:'#FF7A45',kicker:'🏆 RECORD PERSONNEL',title:U.sel,sub:cl?who+' · coaching Mathis Félicité':null,big:dv?{v:dv,l:'depuis le début'}:{v:'🏆',l:'nouveau record'},ring:1,who:who}}
  return null}
