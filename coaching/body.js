@@ -16,7 +16,7 @@ var MRULES=[
  [/dips/i,{pecs:2,triceps:2,delts:1}],
  [/pompe|d[ée]velopp[ée] couch|d[ée]velopp[ée] inclin|[ée]cart[ée]/i,{pecs:2,triceps:1,delts:1}],
  [/militaire|[ée]l[ée]vations? lat/i,{delts:2,triceps:1}],
- [/curl/i,{biceps:2,fore:1}],
+ [/(?<!leg )curl/i,{biceps:2,fore:1}],
  [/extension triceps|triceps/i,{triceps:2}],
  [/relev[ée]s? de jambes|crunch|abdo/i,{abs:2,obl:1}],
  [/gainage lat|planche lat/i,{obl:2,abs:1}],
