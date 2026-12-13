@@ -4,6 +4,36 @@
    et la première méthode qui correspondent au nom. Les mots du lexique trouvés dans le nom ou la consigne
    sont expliqués en bas de la fiche. Un programme peut aussi donner son propre texte avec "howto". */
 var GUIDE=[
+/* ——— Échauffements (avant les autres : leurs noms peuvent contenir « footing ») ——— */
+{k:'x',re:/[ée]chauffement renfo/i,t:'Échauffement renfo haut du corps',
+ what:'À faire à chaque fois avant la séance, environ 9 minutes. D’abord on réveille les articulations, ensuite on monte progressivement en intensité pour que les muscles soient prêts à forcer.',
+ sT:'Articulaire · 2 min 30',eT:'Activo-dynamique · 6 min 30',setup:['Poignets : plie et tends les poignets, 10 fois.','Coudes : plie et tends les bras, 10 fois.','Épaules : grands cercles bras tendus, 10 vers l’avant puis 10 vers l’arrière.','Buste : rotations, 10 de chaque côté.','Hanches : cercles, 10 dans chaque sens.'],
+ exec:['Jumping jacks, 30 secondes.','Bras en croix : ouvre et ferme les bras, 15 fois.','Pompes scapulaires, 10 : en position de pompe bras tendus, tu rapproches puis tu écartes les omoplates, sans plier les coudes.','Shrugs scapulaires à la barre, 8 : suspendu bras tendus, tu descends et tu remontes les épaules.','Tractions australiennes, 8, montée rapide.','Pompes dynamiques, 8.','2 ou 3 tractions strictes faciles.','Séries d’approche avant le premier exercice : 3 reps au poids du corps, puis 2 reps avec la moitié du lest prévu.'],
+ err:['Zapper l’échauffement parce que tu es pressé. C’est là qu’on se blesse.','Aller trop fort tout de suite. L’intensité monte petit à petit.']},
+{k:'x',re:/[ée]chauffement course/i,t:'Échauffement course',
+ what:'Environ 7 minutes avant une séance avec du rythme. On prépare les chevilles, les genoux et les hanches, puis on fait des gammes pour activer les jambes.',
+ sT:'Articulaire · 2 min',eT:'Gammes · sur 20 m, retour en marchant',setup:['Chevilles : monte sur la pointe des pieds puis bascule sur les talons, 10 fois.','Genoux : petites flexions-extensions des jambes, 10 fois.','Hanches : cercles, 10 dans chaque sens et pour chaque jambe.','Fentes avant marchées, 5 par jambe.'],
+ exec:['Balancés de jambe avant-arrière puis sur le côté, 10 par jambe.','Talons-fesses.','Montées de genoux.','Pas chassés, un aller de chaque côté.','Jambes tendues (griffé) : tu cours jambes tendues en ramenant le pied sous toi.','Foulées bondissantes.','2 lignes droites en accélérant progressivement.'],
+ err:['Faire les gammes à froid sans l’articulaire.','Transformer les lignes droites en sprints.']},
+{k:'x',re:/articulaire course/i,t:'Articulaire course',
+ what:'2 minutes avant de partir courir.',
+ exec:['Chevilles : monte sur la pointe des pieds puis bascule sur les talons, 10 fois.','Genoux : petites flexions-extensions des jambes, 10 fois.','Hanches : cercles, 10 dans chaque sens et pour chaque jambe.','Fentes avant marchées, 5 par jambe.','Ensuite tu pars sur ton footing d’échauffement.']},
+{k:'x',re:/gammes/i,t:'Gammes athlétiques',
+ what:'À faire après le footing d’échauffement, quand les muscles sont chauds, juste avant les accélérations. Environ 5 minutes.',
+ eT:'Sur 20 m, retour en marchant',exec:['Balancés de jambe avant-arrière puis sur le côté, 10 par jambe.','Talons-fesses.','Montées de genoux.','Pas chassés, un aller de chaque côté.','Jambes tendues (griffé) : tu cours jambes tendues en ramenant le pied sous toi.','Foulées bondissantes.'],
+ err:['Les faire trop vite. On cherche des appuis propres et toniques, pas la vitesse.']},
+{k:'x',re:/[ée]chauffement r[ée]cup/i,t:'Échauffement footing récup',
+ what:'5 minutes avant un footing tranquille.',
+ exec:['Chevilles : monte sur la pointe des pieds puis bascule sur les talons, 10 fois.','Genoux : petites flexions-extensions des jambes, 10 fois.','Hanches : cercles, 10 dans chaque sens et pour chaque jambe.','Balancés de jambes, 10 par jambe.','Talons-fesses puis montées de genoux, 2 fois 20 m.','Pars très lentement les 5 premières minutes du footing.']},
+{k:'x',re:/[ée]chauffement g[ée]n[ée]ral renfo/i,t:'Échauffement général renfo',
+ what:'Environ 8 minutes, à faire avant n’importe quelle séance de renfo.',
+ sT:'Articulaire · 2 min 30, de haut en bas',eT:'Activo-dynamique · 5 min 30',setup:['Cou : regarde à droite puis à gauche, en haut puis en bas, 5 fois.','Épaules : grands cercles bras tendus, 10 vers l’avant puis 10 vers l’arrière.','Coudes et poignets : plie et tends, 10 fois.','Buste : rotations, 10 de chaque côté.','Hanches : cercles, 10 dans chaque sens.','Genoux : petites flexions-extensions, 10 fois.','Chevilles : pointe puis talons, 10 fois.'],
+ exec:['Jumping jacks, 30 secondes.','Squats au poids du corps, 10.','Fentes arrière avec rotation du buste, 6 par côté.','Good morning, 10 : mains sur la tête, jambes presque tendues, tu penches le buste en avant dos droit puis tu remontes.','Pompes inclinées, mains sur un banc, 8.','Planche avec touches d’épaules, 10.','Une série légère du premier exercice de la séance.']},
+{k:'x',re:/[ée]chauffement g[ée]n[ée]ral (course|cardio)/i,t:'Échauffement général course / cardio',
+ what:'Environ 6 minutes avant une séance de course ou de cardio.',
+ sT:'Articulaire · 2 min',eT:'Mise en route · 4 min',setup:['Chevilles : pointe puis talons, 10 fois.','Genoux : petites flexions-extensions, 10 fois.','Hanches : cercles, 10 dans chaque sens et pour chaque jambe.'],
+ exec:['2 minutes de marche rapide qui passe en petit trot.','Talons-fesses, 20 m.','Montées de genoux, 20 m.','Pas chassés, 20 m de chaque côté.','2 accélérations progressives sur 50 m.']},
+
 /* ——— Méthodes ——— */
 {k:'m',re:/emom/i,t:'EMOM',
  what:'EMOM, ça veut dire « Every Minute On the Minute ». Toutes les minutes, tu fais tes reps, et tu te reposes le temps qu’il reste avant la minute suivante.',
@@ -113,7 +143,7 @@ function hasGuide(e){var g=guideOf(e);return !!(g.mv||g.me||g.howto)}
 function guideHTML(e){var g=guideOf(e),E=gEsc;var h='';
  var list=function(t,a,ol){return a&&a.length?'<div class="gd-s"><span class="gd-h">'+t+'</span><'+(ol?'ol':'ul')+' class="gd-l">'+a.map(function(x){return '<li>'+E(x)+'</li>'}).join('')+'</'+(ol?'ol':'ul')+'></div>':''};
  var block=function(b){if(!b)return '';var r='<div class="gd-b"><h3 class="gd-t">'+E(b.t)+'</h3>';if(b.what)r+='<p class="gd-p">'+E(b.what)+'</p>';
-  r+=list('Placement',b.setup);r+=list('Exécution',b.exec,true);if(b.breath)r+='<div class="gd-s"><span class="gd-h">Respiration</span><p class="gd-p">'+E(b.breath)+'</p></div>';
+  r+=list(b.sT||'Placement',b.setup);r+=list(b.eT||'Exécution',b.exec,true);if(b.breath)r+='<div class="gd-s"><span class="gd-h">Respiration</span><p class="gd-p">'+E(b.breath)+'</p></div>';
   r+=list('À éviter',b.err);if(b.tip)r+='<div class="gd-tip">'+E(b.tip)+'</div>';return r+'</div>'};
  if(g.howto)h+='<div class="gd-b"><h3 class="gd-t">Le mot du coach</h3><p class="gd-p">'+E(g.howto)+'</p></div>';
  h+=block(g.me);h+=block(g.mv);
