@@ -1,0 +1,228 @@
+{
+ "program": "Programme test Push Pull Legs",
+ "sessions": [
+  {
+   "date": "2026-12-21",
+   "name": "Push · Pecs, épaules, triceps",
+   "exercises": [
+    {
+     "name": "Échauffement articulaire",
+     "sets": 1,
+     "reps": 4,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "Nuque, épaules (cercles de bras), puis flexions-extensions des poignets et des coudes. Bassin et hanches en cercles. Tranquille, juste pour réveiller.",
+     "unit": "min"
+    },
+    {
+     "name": "Échauffement dynamique",
+     "sets": 1,
+     "reps": 4,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "Pompes lentes x10, rotations de bras avec élastique ou bâton, 1 série légère de développé à 50 % de ta charge de travail.",
+     "unit": "min"
+    },
+    {
+     "name": "Développé couché",
+     "sets": 4,
+     "reps": 8,
+     "kg": 40,
+     "rpe": 8,
+     "rest": 150,
+     "cue": "Omoplates serrées et basses, pieds bien ancrés. La barre touche le bas des pecs puis tu pousses. Charge indicative : prends ce qui te laisse 2 reps en réserve."
+    },
+    {
+     "name": "Développé militaire haltères",
+     "sets": 3,
+     "reps": 10,
+     "kg": 12,
+     "rpe": 8,
+     "rest": 120,
+     "cue": "Assis, dos collé au dossier. Tu pousses au-dessus de la tête sans cambrer. Charge par haltère."
+    },
+    {
+     "name": "Développé incliné haltères",
+     "sets": 3,
+     "reps": 10,
+     "kg": 14,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Banc à 30°. Descends les haltères au niveau du haut des pecs, coudes à 45° du buste."
+    },
+    {
+     "name": "Élévations latérales",
+     "sets": 3,
+     "reps": 15,
+     "kg": 6,
+     "rpe": 9,
+     "rest": 60,
+     "cue": "Coudes légèrement fléchis, tu montes jusqu'à l'horizontale, pas plus haut. Contrôle la descente."
+    },
+    {
+     "name": "Extensions triceps poulie",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Coudes collés au corps, seul l'avant-bras bouge. Charge selon la machine."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "name": "Pull · Dos, biceps",
+   "exercises": [
+    {
+     "name": "Échauffement articulaire",
+     "sets": 1,
+     "reps": 4,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "Nuque, épaules (cercles de bras), puis flexions-extensions des poignets et des coudes. Bassin et hanches en cercles. Tranquille, juste pour réveiller.",
+     "unit": "min"
+    },
+    {
+     "name": "Échauffement dynamique",
+     "sets": 1,
+     "reps": 4,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "Suspensions actives à la barre (omoplates qui descendent) x8, tirages élastique x15, 1 série légère de tirage.",
+     "unit": "min"
+    },
+    {
+     "name": "Tractions",
+     "sets": 4,
+     "reps": 0,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 150,
+     "cue": "Série max propre à chaque fois : menton au-dessus de la barre, bras tendus en bas. Note tes reps. Si tu n'en fais pas encore, remplace par tirage vertical (4 x 8)."
+    },
+    {
+     "name": "Rowing barre",
+     "sets": 4,
+     "reps": 8,
+     "kg": 40,
+     "rpe": 8,
+     "rest": 120,
+     "cue": "Buste penché à 45°, dos plat. Tu tires la barre vers le nombril en serrant les omoplates."
+    },
+    {
+     "name": "Tirage horizontal poulie",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Poitrine sortie, tu ramènes la poignée au ventre et tu tiens 1 s. Charge selon la machine."
+    },
+    {
+     "name": "Face pull",
+     "sets": 3,
+     "reps": 15,
+     "kg": 0,
+     "rpe": 7,
+     "rest": 60,
+     "cue": "Corde à hauteur des yeux, tu tires vers le visage en écartant les mains. Super pour les épaules."
+    },
+    {
+     "name": "Curl haltères",
+     "sets": 3,
+     "reps": 12,
+     "kg": 10,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Coudes fixes le long du corps, paume vers le ciel en haut (supination). Charge par haltère."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "name": "Legs · Jambes, fessiers",
+   "exercises": [
+    {
+     "name": "Échauffement articulaire",
+     "sets": 1,
+     "reps": 4,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "Hanches en cercles, genoux, puis flexions-extensions des chevilles (pointe/talon). Bassin et dos en douceur. Tranquille, juste pour réveiller.",
+     "unit": "min"
+    },
+    {
+     "name": "Échauffement dynamique",
+     "sets": 1,
+     "reps": 5,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 0,
+     "cue": "Squats au poids du corps x15, fentes marchées x10, ponts fessiers x15, 1 série légère de squat à vide.",
+     "unit": "min"
+    },
+    {
+     "name": "Squat barre",
+     "sets": 4,
+     "reps": 8,
+     "kg": 50,
+     "rpe": 8,
+     "rest": 180,
+     "cue": "Pieds largeur d'épaules, genoux dans l'axe des pieds. Descends au moins à la parallèle, dos gainé. Charge indicative, garde 2 reps en réserve."
+    },
+    {
+     "name": "Soulevé de terre jambes tendues",
+     "sets": 3,
+     "reps": 10,
+     "kg": 40,
+     "rpe": 8,
+     "rest": 120,
+     "cue": "Genoux légèrement fléchis, tu pousses les fesses en arrière, barre collée aux cuisses. Tu dois sentir l'étirement des ischios."
+    },
+    {
+     "name": "Presse à cuisses",
+     "sets": 3,
+     "reps": 12,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Pieds milieu de plateforme, tu descends tant que le bas du dos reste collé. Charge selon la machine."
+    },
+    {
+     "name": "Fentes bulgares",
+     "sets": 3,
+     "reps": 10,
+     "kg": 10,
+     "rpe": 8,
+     "rest": 90,
+     "cue": "Pied arrière sur le banc. 10 par jambe, haltère dans chaque main (charge par haltère)."
+    },
+    {
+     "name": "Mollets debout",
+     "sets": 3,
+     "reps": 15,
+     "kg": 0,
+     "rpe": 8,
+     "rest": 60,
+     "cue": "Monte haut sur la pointe, tiens 1 s, descends lentement jusqu'à l'étirement."
+    },
+    {
+     "name": "Gainage",
+     "sets": 3,
+     "reps": 45,
+     "kg": 0,
+     "rpe": 0,
+     "rest": 45,
+     "cue": "Coudes sous les épaules, fesses serrées, corps aligné.",
+     "unit": "sec"
+    }
+   ]
+  }
+ ]
+}
